@@ -182,7 +182,9 @@ def build_msi(dist: Path, output: Path, wix: str, version: str, *, source: Path 
         raise ValueError("MSI releases require a stable MAJOR.MINOR.PATCH version")
     if any(value > limit for value, limit in zip(map(int, version.split(".")), (255, 255, 65535))):
         raise ValueError("Version exceeds Windows Installer limits")
-    installed = subprocess.check_output([wix, "extension", "list", "-g"], text=True).splitlines()
+    subprocess.run([wix, "eula", "accept", "wix6"], check=False)
+    _ext_list = subprocess.run([wix, "extension", "list", "-g"], text=True, capture_output=True, check=False)
+    installed = _ext_list.stdout.splitlines() if _ext_list.returncode == 0 else []
     extension_args = []
     for extension in WIX_EXTENSIONS:
         reference = f"{extension}/{WIX_VERSION}"
