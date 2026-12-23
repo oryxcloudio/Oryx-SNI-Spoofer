@@ -1,70 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" role="img" aria-label="End-to-End SNI Spoofing Pipeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-label="3D Optical Fiber SNI Spoofing Pipeline">
   <defs>
-    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060c18"/>
-      <stop offset="100%" stop-color="#0d0c21"/>
+    <linearGradient id="ppBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="50%" stop-color="#091225"/>
+      <stop offset="100%" stop-color="#100b24"/>
     </linearGradient>
-    <linearGradient id="pStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#905ecd" stop-opacity="0.5"/>
+    <linearGradient id="ppRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.62"/>
     </linearGradient>
-    <linearGradient id="pipeLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#52f3e8"/>
-      <stop offset="100%" stop-color="#a855f7"/>
+    <linearGradient id="tubeGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="35%" stop-color="#52f3e8" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#905ecd" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#030711" stop-opacity="0.5"/>
     </linearGradient>
-    <filter id="pGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <filter id="ppShadow" x="-12%" y="-12%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="ppBloom" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <style>
-    .ph {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 700; letter-spacing: 2.2px; }}
-    .pt {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 800; }}
-    .ps {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
+    .p-head {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 2.4px; }}
+    .p-title {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 800; }}
+    .p-sub {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
+    .p-num {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 800; }}
   </style>
 
-  <rect x="2" y="2" width="1196" height="171" rx="18" fill="url(#pBg)" stroke="url(#pStroke)" stroke-width="1.3"/>
-  <text x="600" y="34" text-anchor="middle" fill="#89a8c4" font-size="11.5" class="ph">END-TO-END SNI SPOOFING &amp; MULTI-ENGINE ROUTING PIPELINE</text>
+  <rect x="2" y="2" width="1196" height="221" rx="22" fill="url(#ppBg)" stroke="url(#ppRim)" stroke-width="1.5"/>
+  <rect x="260" y="2" width="680" height="2" fill="url(#ppRim)"/>
+  <text x="600" y="38" text-anchor="middle" fill="#9bc0dc" font-size="11.8" class="p-head">3D END-TO-END SNI SPOOFING &amp; MULTI-ENGINE TUNNEL PIPELINE</text>
 
-  <!-- Connector lines -->
-  <line x1="340" y1="104" x2="452" y2="104" stroke="url(#pipeLine)" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.6"/>
-  <line x1="748" y1="104" x2="860" y2="104" stroke="url(#pipeLine)" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.6"/>
-
-  <!-- Animated packets -->
-  <circle r="4.2" fill="#52f3e8" filter="url(#pGlow)">
-    <animateMotion dur="2s" repeatCount="indefinite" path="M 340 104 L 452 104"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="4.2" fill="#c084fc" filter="url(#pGlow)">
-    <animateMotion dur="2s" begin="0.85s" repeatCount="indefinite" path="M 748 104 L 860 104"/>
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="2s" begin="0.85s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Step 1 -->
-  <g transform="translate(52, 62)">
-    <rect width="288" height="84" rx="14" fill="#0b182c" stroke="#52f3e8" stroke-opacity="0.45"/>
-    <circle cx="30" cy="30" r="11" fill="#0d2f3a" stroke="#52f3e8"/>
-    <text x="30" y="34" text-anchor="middle" fill="#52f3e8" font-size="11" font-weight="800" class="pt">1</text>
-    <text x="52" y="34" fill="#f3fbff" font-size="15" class="pt">Configure &amp; Scan</text>
-    <text x="20" y="61" fill="#89acc8" font-size="12" class="ps">Wizard, SNI Maker &amp; Clean IP Finder</text>
+  <rect x="340" y="114" width="116" height="18" rx="9" fill="url(#tubeGlass)" stroke="#52f3e8" stroke-opacity="0.4"/>
+  <line x1="346" y1="123" x2="450" y2="123" stroke="#52f3e8" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <g filter="url(#ppBloom)">
+    <ellipse rx="14" ry="4" fill="#52f3e8">
+      <animateMotion dur="1.7s" repeatCount="indefinite" path="M 346 123 L 450 123"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.7s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle r="3.5" fill="#ffffff">
+      <animateMotion dur="1.7s" repeatCount="indefinite" path="M 346 123 L 450 123"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- Step 2 -->
-  <g transform="translate(456, 62)">
-    <rect width="288" height="84" rx="14" fill="#11162e" stroke="url(#pipeLine)" stroke-width="1.3"/>
-    <circle cx="30" cy="30" r="11" fill="#1b1c3f" stroke="#7dd3fc"/>
-    <text x="30" y="34" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800" class="pt">2</text>
-    <text x="52" y="34" fill="#f3fbff" font-size="15" class="pt">Spoof &amp; Tunnel</text>
-    <text x="20" y="61" fill="#9fb0d4" font-size="12" class="ps">Xray SNI · PoW · Direct · Tor</text>
+  <rect x="744" y="114" width="116" height="18" rx="9" fill="url(#tubeGlass)" stroke="#c084fc" stroke-opacity="0.45"/>
+  <line x1="750" y1="123" x2="854" y2="123" stroke="#c084fc" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="6 6"/>
+  <g filter="url(#ppBloom)">
+    <ellipse rx="14" ry="4" fill="#c084fc">
+      <animateMotion dur="1.7s" begin="0.7s" repeatCount="indefinite" path="M 750 123 L 854 123"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.7s" begin="0.7s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle r="3.5" fill="#ffffff">
+      <animateMotion dur="1.7s" begin="0.7s" repeatCount="indefinite" path="M 750 123 L 854 123"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.7s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- Step 3 -->
-  <g transform="translate(860, 62)">
-    <rect width="288" height="84" rx="14" fill="#15102b" stroke="#905ecd" stroke-opacity="0.55"/>
-    <circle cx="30" cy="30" r="11" fill="#23143d" stroke="#c084fc"/>
-    <text x="30" y="34" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="800" class="pt">3</text>
-    <text x="52" y="34" fill="#f3fbff" font-size="15" class="pt">Unblocked Access</text>
-    <text x="20" y="61" fill="#b4a7d6" font-size="12" class="ps">Proxy, TUN &amp; Mobile LAN Gateway</text>
+  <g transform="translate(46, 68)" filter="url(#ppShadow)">
+    <rect x="0" y="6" width="298" height="110" rx="16" fill="#03131f" stroke="#52f3e8" stroke-opacity="0.22"/>
+    <rect x="0" y="0" width="298" height="110" rx="16" fill="#0a192e" stroke="#52f3e8" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="26" y="1" width="140" height="2" fill="#52f3e8" opacity="0.85"/>
+    <rect x="18" y="20" width="34" height="34" rx="10" fill="#0a2d3a" stroke="#52f3e8"/>
+    <text x="35" y="42" text-anchor="middle" fill="#52f3e8" font-size="13" class="p-num">01</text>
+    <text x="64" y="42" fill="#f5fbff" font-size="16" class="p-title">Scan &amp; SNI Lab</text>
+    <text x="20" y="76" fill="#8eb4d0" font-size="12.2" class="p-sub">Quick Wizard, SNI Maker &amp; Clean IP</text>
+    <text x="20" y="95" fill="#52f3e8" font-size="10.5" class="p-num">MCI · IRANCELL · AUTO</text>
+  </g>
+
+  <g transform="translate(451, 68)" filter="url(#ppShadow)">
+    <rect x="0" y="6" width="298" height="110" rx="16" fill="#090c1f" stroke="#7dd3fc" stroke-opacity="0.26"/>
+    <rect x="0" y="0" width="298" height="110" rx="16" fill="#101734" stroke="url(#ppRim)" stroke-width="1.5"/>
+    <rect x="50" y="1" width="198" height="2" fill="url(#ppRim)"/>
+    <rect x="18" y="20" width="34" height="34" rx="10" fill="#172044" stroke="#7dd3fc"/>
+    <text x="35" y="42" text-anchor="middle" fill="#7dd3fc" font-size="13" class="p-num">02</text>
+    <text x="64" y="42" fill="#ffffff" font-size="16" class="p-title">Spoof &amp; Tunnel</text>
+    <text x="20" y="76" fill="#a2b4d8" font-size="12.2" class="p-sub">Fake SNI + ECH + 4-Engine Core</text>
+    <text x="20" y="95" fill="#7dd3fc" font-size="10.5" class="p-num">XRAY · POW · DIRECT · TOR</text>
+  </g>
+
+  <g transform="translate(856, 68)" filter="url(#ppShadow)">
+    <rect x="0" y="6" width="298" height="110" rx="16" fill="#100821" stroke="#c084fc" stroke-opacity="0.26"/>
+    <rect x="0" y="0" width="298" height="110" rx="16" fill="#161030" stroke="#c084fc" stroke-opacity="0.58" stroke-width="1.3"/>
+    <rect x="26" y="1" width="140" height="2" fill="#c084fc" opacity="0.88"/>
+    <rect x="18" y="20" width="34" height="34" rx="10" fill="#251442" stroke="#c084fc"/>
+    <text x="35" y="42" text-anchor="middle" fill="#e9d5ff" font-size="13" class="p-num">03</text>
+    <text x="64" y="42" fill="#f8f5ff" font-size="16" class="p-title">Unblocked Access</text>
+    <text x="20" y="76" fill="#b7aad9" font-size="12.2" class="p-sub">System Proxy, TUN &amp; LAN Gateway</text>
+    <text x="20" y="95" fill="#d8b4fe" font-size="10.5" class="p-num">SAFE RESTORE · APP BYPASS</text>
   </g>
 </svg>

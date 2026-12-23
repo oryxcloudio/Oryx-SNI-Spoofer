@@ -1,51 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 134" width="1200" height="134" role="img" aria-label="Support Oryx-SNI-Spoofer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 162" width="1200" height="162" role="img" aria-label="Support Oryx-SNI-Spoofer 3D Banner">
   <defs>
-    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071324"/>
-      <stop offset="55%" stop-color="#0b152a"/>
-      <stop offset="100%" stop-color="#140d28"/>
+    <linearGradient id="spBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061426"/>
+      <stop offset="52%" stop-color="#0b142a"/>
+      <stop offset="100%" stop-color="#170e2e"/>
     </linearGradient>
-    <linearGradient id="sBorder" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.6"/>
+    <linearGradient id="spRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.68"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.72"/>
     </linearGradient>
-    <filter id="sGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+    <linearGradient id="spSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#52f3e8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="spClip"><rect x="2" y="2" width="1196" height="150" rx="20"/></clipPath>
+    <filter id="spShadow" x="-10%" y="-12%" width="120%" height="136%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <filter id="spBloom" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <style>
-    .st {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 800; letter-spacing: 1.5px; }}
-    .sd {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
-    .sp {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 700; }}
-    .hb {{ transform-origin: 68px 67px; animation: beat 2.6s ease-in-out infinite; }}
-    .sd1 {{ animation: dotP 2s ease-in-out infinite; }}
-    .sd2 {{ animation: dotP 2s ease-in-out 1s infinite; }}
-    @keyframes beat {{ 0%, 100% {{ transform: scale(1); }} 18% {{ transform: scale(1.1); }} 32% {{ transform: scale(0.98); }} 48% {{ transform: scale(1.06); }} }}
-    @keyframes dotP {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
+    .s-title {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 900; letter-spacing: 1.6px; }}
+    .s-sub {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
+    .s-pill {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 800; }}
+    .c-beat {{ animation: cBeat 2.8s ease-in-out infinite; }}
+    .s-glint {{ animation: sGlint 7s ease-in-out infinite; }}
+    .s-d1 {{ animation: sDot 2s ease-in-out infinite; }}
+    .s-d2 {{ animation: sDot 2s ease-in-out 1s infinite; }}
+    @keyframes cBeat {{ 0%, 100% {{ transform: scale(1); }} 20% {{ transform: scale(1.08); }} 38% {{ transform: scale(0.98); }} 54% {{ transform: scale(1.05); }} }}
+    @keyframes sGlint {{ 0% {{ transform: translateX(-320px); opacity: 0; }} 25% {{ opacity: 1; }} 75% {{ opacity: 1; }} 100% {{ transform: translateX(1320px); opacity: 0; }} }}
+    @keyframes sDot {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
   </style>
 
-  <rect x="2" y="2" width="1196" height="130" rx="18" fill="url(#sBg)" stroke="url(#sBorder)" stroke-width="1.4"/>
+  <rect x="2" y="8" width="1196" height="150" rx="20" fill="#030812" stroke="#52f3e8" stroke-opacity="0.22"/>
+  <g clip-path="url(#spClip)">
+    <rect x="2" y="2" width="1196" height="150" rx="20" fill="url(#spBg)"/>
+    <polygon points="0,0 160,0 70,152 -90,152" fill="url(#spSweep)" class="s-glint"/>
+  </g>
+  <rect x="2" y="2" width="1196" height="150" rx="20" fill="none" stroke="url(#spRim)" stroke-width="1.5"/>
+  <rect x="220" y="2.5" width="760" height="2" fill="url(#spRim)"/>
 
-  <!-- Pulsing Heart Icon -->
-  <g class="hb">
-    <rect x="36" y="35" width="64" height="64" rx="16" fill="#0d2236" stroke="url(#sBorder)" stroke-width="1.4"/>
-    <path d="M 68 81 C 68 81 51 70 51 59.5 C 51 54.5 55 51 59.8 51 C 63 51 66 52.8 68 55.6 C 70 52.8 73 51 76.2 51 C 81 51 85 54.5 85 59.5 C 85 70 68 81 68 81 Z"
-          fill="none" stroke="#52f3e8" stroke-width="2.4" stroke-linejoin="round" filter="url(#sGlow)"/>
+  <g transform="translate(76, 77)">
+    <rect x="-38" y="-38" width="76" height="76" rx="20" fill="#0a1f36" stroke="url(#spRim)" stroke-width="1.5"/>
+    <g class="c-beat" filter="url(#spBloom)">
+      <path d="M 0 20 C 0 20 -22 6 -22 -7 C -22 -14 -16 -19 -9.5 -19 C -5 -19 -1.8 -16.5 0 -13 Z" fill="#52f3e8" fill-opacity="0.92"/>
+      <path d="M 0 20 C 0 20 22 6 22 -7 C 22 -14 16 -19 9.5 -19 C 5 -19 1.8 -16.5 0 -13 Z" fill="#c084fc" fill-opacity="0.92"/>
+      <line x1="0" y1="-13" x2="0" y2="20" stroke="#ffffff" stroke-width="1.3" opacity="0.85"/>
+    </g>
   </g>
 
-  <text x="122" y="58" fill="#f4fbff" font-size="18.5" class="st">SUPPORT ORYX-SNI-SPOOFER</text>
-  <text x="122" y="84" fill="#9bb8d4" font-size="13.5" class="sd">Keep Oryx-SNI-Spoofer fast, open-source, and 100% free with continuous updates for everyone.</text>
+  <text x="136" y="66" fill="#ffffff" font-size="20" class="s-title">SUPPORT ORYX-SNI-SPOOFER</text>
+  <text x="136" y="95" fill="#9bc0dc" font-size="13.8" class="s-sub">Keep Oryx-SNI-Spoofer open-source, ultra-fast, and 100% free with continuous updates.</text>
+  <text x="136" y="118" fill="#6f93b5" font-size="11.5" class="s-pill">OPEN SOURCE  •  GPL-3.0  •  COMMUNITY POWERED</text>
 
-  <!-- Right Crypto Ready Pills -->
-  <g transform="translate(932, 26)">
-    <rect width="234" height="36" rx="11" fill="#081c2b" stroke="#52f3e8" stroke-opacity="0.45"/>
-    <circle cx="20" cy="18" r="4" fill="#52f3e8" class="sd1"/>
-    <text x="34" y="22.5" fill="#d9faf8" font-size="12" class="sp">TRX / TRC20 Ready</text>
+  <g transform="translate(918, 28)" filter="url(#spShadow)">
+    <rect x="0" y="3" width="248" height="42" rx="13" fill="#03121e"/>
+    <rect x="0" y="0" width="248" height="42" rx="13" fill="#091f30" stroke="#52f3e8" stroke-opacity="0.58"/>
+    <circle cx="22" cy="21" r="4.5" fill="#52f3e8" class="s-d1" filter="url(#spBloom)"/>
+    <text x="38" y="25.5" fill="#e2fffd" font-size="12.5" class="s-pill">TRX / TRC20 Ready</text>
   </g>
-  <g transform="translate(932, 72)">
-    <rect width="234" height="36" rx="11" fill="#17102c" stroke="#c084fc" stroke-opacity="0.5"/>
-    <circle cx="20" cy="18" r="4" fill="#c084fc" class="sd2"/>
-    <text x="34" y="22.5" fill="#efe4ff" font-size="12" class="sp">TON / GRAM Ready</text>
+  <g transform="translate(918, 84)" filter="url(#spShadow)">
+    <rect x="0" y="3" width="248" height="42" rx="13" fill="#0d081d"/>
+    <rect x="0" y="0" width="248" height="42" rx="13" fill="#191133" stroke="#c084fc" stroke-opacity="0.62"/>
+    <circle cx="22" cy="21" r="4.5" fill="#c084fc" class="s-d2" filter="url(#spBloom)"/>
+    <text x="38" y="25.5" fill="#f3e8ff" font-size="12.5" class="s-pill">TON / GRAM Ready</text>
   </g>
 </svg>

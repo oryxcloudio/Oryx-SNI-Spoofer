@@ -1,20 +1,28 @@
 <div align="center">
 
-<img src="assets/icon.png" width="112" alt="Oryx-SNI-Spoofer icon">
+<picture>
+  <img src="assets/github/hero-banner.svg" width="100%" alt="Oryx-SNI-Spoofer v3.3.3 3D Hero Banner">
+</picture>
 
-# Oryx-SNI-Spoofer — Windows
+<br/>
 
-**A one-click Windows network dashboard: Xray + Patterniha SNI spoofing, and a second Psiphon-over-WARP engine.**
+**A one-click Windows network dashboard: Xray + Patterniha SNI spoofing, Psiphon-over-WARP (`Oryx PoW`), plus `Oryx Direct` and `Oryx Tor`.**
 
-[![Version](https://img.shields.io/badge/version-3.3.3-2ea44f?style=flat-square)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](#download--quick-start)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/oryxcloudio/Oryx-SNI-Spoofer?style=flat-square&label=latest)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/oryxcloudio/Oryx-SNI-Spoofer/total?style=flat-square)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases)
+[![Download](https://img.shields.io/badge/DOWNLOAD-WINDOWS%20x64-0ea5e9?style=for-the-badge&logo=windows&logoColor=white&labelColor=060d1b)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-ORYXPLN-52f3e8?style=for-the-badge&logo=telegram&logoColor=030712&labelColor=060d1b)](https://t.me/Oryxpln)
+[![Website](https://img.shields.io/badge/WEBSITE-ORYX%20CLOUD-a855f7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=060d1b)](https://oryxcloudbot.seamlesss.ir/)
+[![Version](https://img.shields.io/badge/VERSION-v3.3.3-6366f1?style=for-the-badge&labelColor=060d1b)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/tag/v3.3.3)
 
-[فارسی](./README.md) · **English** · [Step-by-step guide](https://oryxcloudbot.seamlesss.ir/) · [Telegram](https://t.me/Oryxpln)
+[![Latest release](https://img.shields.io/github/v/release/oryxcloudio/Oryx-SNI-Spoofer?style=flat-square&label=latest&color=52f3e8&labelColor=0b1629)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/oryxcloudio/Oryx-SNI-Spoofer/total?style=flat-square&color=a855f7&labelColor=0b1629)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-38bdf8?style=flat-square&logo=windows&labelColor=0b1629)](#download--quick-start)
+[![License](https://img.shields.io/badge/license-GPL--3.0-905ecd?style=flat-square&labelColor=0b1629)](LICENSE)
 
-<img src="assets/readme/engine1-home.png" width="860" alt="Engine 1 home screen">
+[فارسی](./README.md) · **English** · [Step-by-step guide](https://oryxcloudbot.seamlesss.ir/) · [Telegram](https://t.me/Oryxpln) · [Support](#support--donate)
+
+<br/>
+
+<img src="assets/github/app-showcase.svg" width="100%" alt="Oryx-SNI-Spoofer 3D Dashboard Preview">
 
 </div>
 
@@ -25,27 +33,35 @@
 - [Overview](#overview)
 - [Features](#features)
 - [Engine 1 — Xray + SNI spoofing](#engine-1--xray--sni-spoofing)
-- [Engine 2 — Oryx PoW (Psiphon over WARP)](#engine-2--uac-pow-psiphon-over-warp)
+- [Engine 2 — Oryx PoW (Psiphon over WARP)](#engine-2--oryx-pow-psiphon-over-warp)
+- [Additional Engines — Oryx Direct & Oryx Tor](#additional-engines--oryx-direct--oryx-tor)
 - [Download & quick start](#download--quick-start)
 - [Build from source](#build-from-source)
 - [FAQ & troubleshooting](#faq--troubleshooting)
-- [What's new in 1.1.2](#whats-new-in-112)
+- [What's new in 3.3.3](#whats-new-in-333)
+- [Support & Donate](#support--donate)
 - [Credits](#credits)
 - [License](#license)
 
 ## Overview
 
-Oryx-SNI-Spoofer Windows wraps two complete tunnel engines in one bilingual (Persian/English, RTL/LTR) desktop app:
+**Oryx-SNI-Spoofer** for Windows wraps complete tunnel engines in one bilingual (Persian/English, RTL/LTR) desktop app:
 
-| | Engine 1 — `Xray` | Engine 2 — `Oryx PoW` |
-|---|---|---|
-| Core | `Xray` + Patterniha SNI-spoofing core | `aether` (WARP / MASQUE) + `Psiphon` |
-| Needs configs | Yes (built-in suggested list, your own, or SNI Maker) | No |
-| Best for | MCI / IranCell lines with SNI filtering | Lines where configs keep dying |
+| | Engine 1 — `Xray` | Engine 2 — `Oryx PoW` | Engine 3 — `Oryx Direct` | Engine 4 — `Oryx Tor` |
+|---|---|---|---|---|
+| Core | `Xray` + Patterniha SNI-spoofing core | `aether` (WARP / MASQUE) + `Psiphon` | WireGuard over HTTP/2 or direct TLS + DNS Lab | `Tor` with WebTunnel, Snowflake & obfs4 |
+| Needs configs | Yes (built-in suggested list, your own, or SNI Maker) | No | No | No (OOB automatic bridge fetch) |
+| Best for | MCI / IranCell lines with SNI filtering | Lines where configs keep dying | Fast direct routes on filtered networks | Heavy censorship & resilient fallback |
 
-Both engines apply the Windows proxy automatically and restore the previous proxy and network state on disconnect, exit, or after a crash.
+All engines apply the Windows proxy automatically and restore the previous proxy and network state on disconnect, exit, or after a crash.
 
 ## Features
+
+<div align="center">
+  <img src="assets/github/features-grid.svg" width="100%" alt="Oryx-SNI-Spoofer 3D Feature Cards">
+</div>
+
+<br/>
 
 **Connection & routing**
 - Separate, isolated profiles for **MCI / Hamrah Aval**, **IranCell** and **Auto**; changing one never overwrites the other.
@@ -71,13 +87,16 @@ Both engines apply the Windows proxy automatically and restore the previous prox
 - Readable, grouped **Live Logs** with summary header and connect summary.
 - Simple and pro **Tuning** dialogs (route, SNI, DNS, timeouts, fallback, pattern core).
 - Engine switch guard (asks before disconnecting), one-time coach marks, GitHub Releases update checker.
-- One-time **1.1.1 data reset** — old data is *moved* (never deleted) to `%APPDATA%\Oryx-SNI-Spoofer.backup-before-1.1.1-<time>` so 1.1.1 starts clean with the wizard.
+- Safe one-time data reset — old data is *moved* (never deleted) to a backup directory inside `%APPDATA%`.
 
 ## Engine 1 — Xray + SNI spoofing
 
 Xray routes traffic through the Patterniha core, which disguises the TLS handshake with a fake SNI toward a clean Cloudflare edge.
 
 <table>
+<tr>
+<td colspan="2" align="center"><img src="assets/readme/engine1-home.png" width="860" alt="Engine 1 home screen"><br><sub>Engine 1 home screen</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-maker.png" alt="SNI Maker"><br><sub>SNI Maker</sub></td>
 <td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-lab.png" alt="SNI Lab"><br><sub>SNI Lab</sub></td>
@@ -104,11 +123,30 @@ No configs needed: `aether` raises a WARP leg (MASQUE / WireGuard ladder with cl
 
 Options include Psiphon-over-WARP (default), HTTP/2 fragment, parallel MASQUE sessions, low-RTT IP pick and direct-Psiphon-first.
 
+## Additional Engines — Oryx Direct & Oryx Tor
+
+- **Oryx Direct:** WireGuard over HTTP/2 or direct TLS with built-in **DNS Lab** and direct site routing.
+- **Oryx Tor:** Autopilot Tor connectivity supporting **WebTunnel**, **Snowflake**, **obfs4**, and automatic OOB bridge fetching.
+
 ## Download & quick start
 
-1. Download `Oryx-SNI-Spoofer-Windows-Portable.zip` or `Oryx-SNI-Spoofer-Windows-Setup.msi` from **[Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)** and verify it with `SHA256SUMS.txt`.
-2. Run the MSI, or extract the complete Portable ZIP into its own folder.
-3. Run `Oryx-SNI-Spoofer.exe` and accept the UAC prompt (admin is needed for the spoofing driver, TUN and gateway).
+<div align="center">
+  <img src="assets/github/routing-pipeline.svg" width="100%" alt="3D Optical Fiber SNI Spoofing Pipeline">
+</div>
+
+<br/>
+
+Download the package that matches your preference from **[Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)**:
+
+| Release File | Best For |
+|---|---|
+| **`Oryx-SNI-Spoofer-Update-3.3.3.exe`** | **Graphical Installer & Updater (Recommended)** — Offline bilingual setup |
+| `Oryx-SNI-Spoofer-Windows-Setup.msi` | Standard Windows Installer package |
+| `Oryx-SNI-Spoofer-Windows-Portable.zip` | Portable build (no installation required) |
+
+1. Download `Oryx-SNI-Spoofer-Update-3.3.3.exe`, `Oryx-SNI-Spoofer-Windows-Setup.msi`, or `Oryx-SNI-Spoofer-Windows-Portable.zip` from **[Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)** and verify it with `SHA256SUMS.txt`.
+2. Run the graphical installer / MSI, or extract the complete Portable ZIP into its own folder.
+3. Run `Oryx-SNI-Spoofer.exe` and accept the Windows Administrator prompt (admin is needed for the spoofing driver, TUN and gateway).
 4. Follow the quick-start wizard, then press **Connect**.
 
 No Python install is required. Full illustrated guide: **[oryxcloudbot.seamlesss.ir](https://oryxcloudbot.seamlesss.ir/)**.
@@ -119,8 +157,8 @@ No Python install is required. Full illustrated guide: **[oryxcloudbot.seamlesss
 
 ```powershell
 git clone https://github.com/oryxcloudio/Oryx-SNI-Spoofer.git
-cd UAC-SNI-Spoofer-Windows
-powershell -ExecutionPolicy Bypass -File .\build.ps1
+cd Oryx-SNI-Spoofer
+powershell -ExecutionPolicy Bypass -File .uild.ps1
 # -> dist\Oryx-SNI-Spoofer\Oryx-SNI-Spoofer.exe
 ```
 
@@ -131,19 +169,19 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 | `xray.exe`, `geoip.dat`, `geosite.dat` | Xray-core `26.3.27` release, SHA-256 pinned |
 | `sing-box.exe`, `libcronet.dll` | sing-box `1.13.14` release, SHA-256 pinned |
 | `uac-psiphon.exe` | `go build` of `pow_helper/` (Psiphon tunnel-core, pinned by `go.sum`) |
-| `aether.exe` | Native Windows build from the pinned Android PoW snapshot in `core/aether` and `core/quiche`, including H3 and Windows trust-store support |
+| `aether.exe` | Native Windows build from the pinned PoW snapshot in `core/aether` and `core/quiche`, including H3 and Windows trust-store support |
 | `uac-direct.exe`, `uac-direct-xray.exe`, `uac-direct-mask.exe` | Native build from `core/direct` and checksum-verified Xray and ByeDPI downloads |
 | `uac-pow-guard.exe`, `uac-direct-guard.exe` | MSVC build of the Windows Filtering Platform helper in `tools/pow-guard.c` |
 
 Run from source without packaging: `python -m pip install -r requirements.txt`, `.\install-engine.ps1`, `python main.py`.
 
-To package a release, install WiX Toolset 6.0.2 with `dotnet tool install --global wix --version 6.0.2` and run `.\release.ps1`. The two Windows x64 packages and their hashes are written to `github_release`. Attach both packages to the GitHub release tagged `v<version>`. The in-app updater uses GitHub's published asset size and digest. Older Portable copies can move to the new updater by extracting a current Portable package. Both distributions keep settings in `%APPDATA%\Oryx-SNI-Spoofer`.
+To package a release, install WiX Toolset 6.0.2 with `dotnet tool install --global wix --version 6.0.2` and run `.elease.ps1`. All Windows x64 packages (`Oryx-SNI-Spoofer-Update-3.3.3.exe`, MSI, Portable) and their SHA-256 hashes are written to `github_release`. Both distributions keep settings in `%APPDATA%\Oryx-SNI-Spoofer`.
 
 ## FAQ & troubleshooting
 
 <details><summary><b>It doesn't connect on Engine 1.</b></summary>
 
-Run the quick-start wizard again, select your carrier manually, and try **Auto**. Use SNI Maker or Clean IP to refresh routes. If configs keep dying, try Engine 2.
+Run the quick-start wizard again, select your carrier manually, and try **Auto**. Use SNI Maker or Clean IP to refresh routes. If configs keep dying, try Engine 2 (`Oryx PoW`), `Oryx Direct`, or `Oryx Tor`.
 </details>
 
 <details><summary><b>Which proxy mode should I use?</b></summary>
@@ -156,9 +194,9 @@ Run the quick-start wizard again, select your carrier manually, and try **Auto**
 No. ICMP can't travel over SOCKS/VLESS/Trojan, so `ping` is routed direct on purpose.
 </details>
 
-<details><summary><b>My old settings disappeared after updating to 1.1.1.</b></summary>
+<details><summary><b>My old settings disappeared after a reset.</b></summary>
 
-That is the one-time 1.1.1 reset. Everything was moved to `%APPDATA%\Oryx-SNI-Spoofer.backup-before-1.1.1-<time>`; nothing was deleted. It never runs again.
+Nothing is deleted — old data is safely moved to a backup folder inside `%APPDATA%`.
 </details>
 
 <details><summary><b>The internet is broken after a crash.</b></summary>
@@ -166,17 +204,34 @@ That is the one-time 1.1.1 reset. Everything was moved to `%APPDATA%\Oryx-SNI-Sp
 Start the app once and exit: it restores the saved Windows proxy and gateway state automatically.
 </details>
 
-## What's new in 1.1.2
+## What's new in 3.3.3
 
-- Automatic WARP key fetch via OOB lane (<code>keyfetch-net</code> / SChannel) for networks like AS48944; TUN guard and proxy port reserve.
-- Engine 2 **Oryx PoW** (Psiphon over WARP) with its own settings, exit-country picker and speed options.
-- Quick-start wizard, coach marks and a full illustrated guide site.
-- Auto mode now picks by real quality (page load + throughput) among parallel-tested candidates.
-- Iranian sites go direct by default; Mux off by default.
-- Faster public-IP lookup (multi-source, cached).
-- Clean IP finder, ECH key cache, SNI finder, Gene Lab import.
-- One-time data reset for a clean start (old data moved to a backup folder).
-- A fresh clone now builds everything (`aether`, `uac-psiphon` included) with `build.ps1`.
+- Full **Oryx-SNI-Spoofer v3.3.3** rebrand, new glassmorphic icon, bilingual offline installer (`Oryx-SNI-Spoofer-Update-3.3.3.exe`), and verified GitHub Releases auto-updater.
+- Four integrated engines: **Xray + Patterniha SNI**, **Oryx PoW** (Psiphon over WARP), **Oryx Direct**, and **Oryx Tor**.
+- Automatic WARP key fetch via OOB lane (`keyfetch-net` / SChannel) for networks like AS48944; TUN guard and proxy port reserve.
+- Quick-start wizard, coach marks, and Auto mode quality picking (real page load + throughput).
+- Iranian sites direct by default, Mux off by default, faster multi-source public IP lookup.
+- Clean IP finder, ECH key cache, SNI finder, and Gene Lab import.
+- Built-in **Support / Donate** dialog and direct links to Source Code, Telegram, and Official Website.
+
+## Support & Donate
+
+<div align="center">
+  <img src="assets/github/support-banner.svg" width="100%" alt="Support Oryx-SNI-Spoofer">
+</div>
+
+<br/>
+
+Support free, open-source development of **Oryx-SNI-Spoofer**:
+
+| Network | Wallet Address |
+|---|---|
+| **TRX (TRON / TRC20)** | `TRHTMgUp35azwYKB3HUfYSpUUWUZMeutgf` |
+| **TON (GRAM)** | `UQA-cwhNE5ErWmnctjCF0ktdtZMM1PmK5m4v8fehWAkmgjkR` |
+
+- **Telegram Channel:** [t.me/Oryxpln](https://t.me/Oryxpln)
+- **Official Website:** [oryxcloudbot.seamlesss.ir](https://oryxcloudbot.seamlesss.ir/)
+- **Source Code:** [github.com/oryxcloudio/Oryx-SNI-Spoofer](https://github.com/oryxcloudio/Oryx-SNI-Spoofer)
 
 ## Credits
 
@@ -184,10 +239,10 @@ Start the app once and exit: it restores the saved Windows proxy and gateway sta
 - [**Xray-core**](https://github.com/XTLS/Xray-core) — tunnel core.
 - [**sing-box**](https://github.com/SagerNet/sing-box) `v1.13.14` by SagerNet — optional TUN mode; license shipped as `bin/sing-box-LICENSE`.
 - [**Psiphon tunnel-core**](https://github.com/Psiphon-Labs/psiphon-tunnel-core) — inner hop of Engine 2 (`pow_helper/`).
-- **aether** — WARP/MASQUE client from [UAC-SNI-Spoofer-Android](https://github.com/oryxcloudio/Oryx-SNI-Spoofer), licensed AGPL-3.0-only.
+- **aether** — WARP/MASQUE client, licensed AGPL-3.0-only.
 
 ## License
 
 Released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE). You may use, study and modify the software; distributed modified versions must stay GPL-3.0 and provide source. Do not remove Patterniha credits from this project or derivative distributions.
 
-<div align="center"><sub>Copyright © 2026 oryxcloudio</sub></div>
+<div align="center"><sub>Copyright © 2026 oryxcloudio • Oryx-SNI-Spoofer</sub></div>

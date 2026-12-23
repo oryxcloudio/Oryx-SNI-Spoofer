@@ -1,80 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" width="1200" height="195" role="img" aria-label="Oryx-SNI-Spoofer Key Features">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Oryx-SNI-Spoofer 3D Feature Cards">
   <defs>
-    <linearGradient id="fCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091324"/>
-      <stop offset="100%" stop-color="#0d0d22"/>
+    <linearGradient id="fcBgC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1c32"/>
+      <stop offset="100%" stop-color="#060d1b"/>
     </linearGradient>
-    <linearGradient id="fCyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#52f3e8" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1"/>
+    <linearGradient id="fcBgP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171233"/>
+      <stop offset="100%" stop-color="#080a1a"/>
     </linearGradient>
-    <linearGradient id="fPurp" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#905ecd" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.1"/>
+    <linearGradient id="topCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#52f3e8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="topPurp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#905ecd" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d8b4fe" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5fff9"/>
+      <stop offset="100%" stop-color="#52f3e8"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0b3c5d"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fcClip1"><rect x="0" y="0" width="278" height="208" rx="20"/></clipPath>
+    <filter id="fcShadow" x="-15%" y="-12%" width="130%" height="142%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
   </defs>
   <style>
-    .ft {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 800; letter-spacing: 1px; }}
+    .ft {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 900; letter-spacing: 0.9px; }}
     .fs {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
     .fp {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 700; letter-spacing: 1px; }}
-    .glow1 {{ animation: gPulse 3.6s ease-in-out infinite; }}
-    .glow2 {{ animation: gPulse 3.6s ease-in-out 0.9s infinite; }}
-    .glow3 {{ animation: gPulse 3.6s ease-in-out 1.8s infinite; }}
-    .glow4 {{ animation: gPulse 3.6s ease-in-out 2.7s infinite; }}
-    @keyframes gPulse {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}
+    .bob1 {{ animation: fbob 4.4s ease-in-out infinite; }}
+    .bob2 {{ animation: fbob 4.4s ease-in-out 1.1s infinite; }}
+    .bob3 {{ animation: fbob 4.4s ease-in-out 2.2s infinite; }}
+    .bob4 {{ animation: fbob 4.4s ease-in-out 3.3s infinite; }}
+    .sw1 {{ animation: fsw 6.4s ease-in-out infinite; }}
+    .sw2 {{ animation: fsw 6.4s ease-in-out 1.6s infinite; }}
+    .sw3 {{ animation: fsw 6.4s ease-in-out 3.2s infinite; }}
+    .sw4 {{ animation: fsw 6.4s ease-in-out 4.8s infinite; }}
+    @keyframes fbob {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-5px); }} }}
+    @keyframes fsw {{ 0%, 60% {{ transform: translateX(-180px); opacity: 0; }} 75% {{ opacity: 1; }} 100% {{ transform: translateX(340px); opacity: 0; }} }}
   </style>
 
-  <!-- Card 1 -->
-  <g transform="translate(8, 8)">
-    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#52f3e8" stroke-opacity="0.32" stroke-width="1.2"/>
-    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fCyan)" class="glow1"/>
-    <circle cx="141" cy="48" r="22" fill="#0d2536" stroke="#52f3e8" stroke-opacity="0.45"/>
-    <path d="M 141 35 L 152 41.5 L 152 54.5 L 141 61 L 130 54.5 L 130 41.5 Z" fill="none" stroke="#52f3e8" stroke-width="2"/>
-    <circle cx="141" cy="48" r="3.2" fill="#52f3e8"/>
-    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">MULTI-ENGINE CORE</text>
-    <text x="141" y="117" text-anchor="middle" fill="#8caac6" font-size="12" class="fs">Xray · PoW · Direct · Tor</text>
-    <rect x="65" y="135" width="152" height="26" rx="13" fill="#091f2d" stroke="#52f3e8" stroke-opacity="0.35"/>
-    <text x="141" y="152" text-anchor="middle" fill="#52f3e8" font-size="10" class="fp">4 TUNNEL ENGINES</text>
+  <g transform="translate(14, 12)" filter="url(#fcShadow)">
+    <rect x="0" y="7" width="278" height="208" rx="20" fill="#03131f" stroke="#52f3e8" stroke-opacity="0.24"/>
+    <g clip-path="url(#fcClip1)">
+      <rect x="0" y="0" width="278" height="208" rx="20" fill="url(#fcBgC)"/>
+      <polygon points="0,0 75,0 15,208 -60,208" fill="url(#glint)" class="sw1"/>
+    </g>
+    <rect x="0" y="0" width="278" height="208" rx="20" fill="none" stroke="#52f3e8" stroke-opacity="0.46" stroke-width="1.3"/>
+    <rect x="34" y="1" width="210" height="2.6" rx="1.3" fill="url(#topCyan)"/>
+    <g class="bob1">
+      <ellipse cx="139" cy="84" rx="26" ry="7" fill="#52f3e8" opacity="0.22"/>
+      <polygon points="139,30 167,46 139,62 111,46" fill="url(#cubeTop)"/>
+      <polygon points="111,46 139,62 139,92 111,76" fill="url(#cubeLeft)"/>
+      <polygon points="167,46 139,62 139,92 167,76" fill="url(#cubeRight)"/>
+      <polyline points="111,46 139,62 167,46" fill="none" stroke="#e6ffff" stroke-width="1.2"/>
+    </g>
+    <text x="139" y="124" text-anchor="middle" fill="#f5fbff" font-size="14.5" class="ft">MULTI-ENGINE CORE</text>
+    <text x="139" y="146" text-anchor="middle" fill="#92b6d2" font-size="12" class="fs">Xray · PoW · Direct · Tor</text>
+    <rect x="59" y="164" width="160" height="28" rx="14" fill="#082030" stroke="#52f3e8" stroke-opacity="0.48"/>
+    <text x="139" y="182" text-anchor="middle" fill="#52f3e8" font-size="10.2" class="fp">4 TUNNEL ENGINES</text>
   </g>
 
-  <!-- Card 2 -->
-  <g transform="translate(309, 8)">
-    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#905ecd" stroke-opacity="0.38" stroke-width="1.2"/>
-    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fPurp)" class="glow2"/>
-    <circle cx="141" cy="48" r="22" fill="#1a1534" stroke="#c084fc" stroke-opacity="0.5"/>
-    <path d="M 131 54 L 137 42 L 143 51 L 149 39 L 153 46" fill="none" stroke="#c084fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">SNI LAB &amp; CLEAN IP</text>
-    <text x="141" y="117" text-anchor="middle" fill="#9ea3c9" font-size="12" class="fs">Fake SNI · ECH · Quality Pick</text>
-    <rect x="65" y="135" width="152" height="26" rx="13" fill="#17122f" stroke="#c084fc" stroke-opacity="0.4"/>
-    <text x="141" y="152" text-anchor="middle" fill="#d8b4fe" font-size="10" class="fp">AUTO ROUTE FINDER</text>
+  <g transform="translate(312, 12)" filter="url(#fcShadow)">
+    <rect x="0" y="7" width="278" height="208" rx="20" fill="#0e0920" stroke="#a855f7" stroke-opacity="0.28"/>
+    <g clip-path="url(#fcClip1)">
+      <rect x="0" y="0" width="278" height="208" rx="20" fill="url(#fcBgP)"/>
+      <polygon points="0,0 75,0 15,208 -60,208" fill="url(#glint)" class="sw2"/>
+    </g>
+    <rect x="0" y="0" width="278" height="208" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="34" y="1" width="210" height="2.6" rx="1.3" fill="url(#topPurp)"/>
+    <g class="bob2">
+      <ellipse cx="139" cy="84" rx="28" ry="8" fill="#c084fc" opacity="0.24"/>
+      <polygon points="139,27 167,74 139,86" fill="#a855f7" fill-opacity="0.9"/>
+      <polygon points="139,27 111,74 139,86" fill="#52f3e8" fill-opacity="0.88"/>
+      <line x1="139" y1="27" x2="139" y2="86" stroke="#ffffff" stroke-width="1.4" opacity="0.9"/>
+      <ellipse cx="139" cy="60" rx="34" ry="11" fill="none" stroke="#e9d5ff" stroke-opacity="0.7" stroke-width="1.4"/>
+    </g>
+    <text x="139" y="124" text-anchor="middle" fill="#f8f5ff" font-size="14.5" class="ft">SNI LAB &amp; CLEAN IP</text>
+    <text x="139" y="146" text-anchor="middle" fill="#a9a5d1" font-size="12" class="fs">Fake SNI · ECH · Quality Pick</text>
+    <rect x="59" y="164" width="160" height="28" rx="14" fill="#181233" stroke="#c084fc" stroke-opacity="0.52"/>
+    <text x="139" y="182" text-anchor="middle" fill="#e9d5ff" font-size="10.2" class="fp">AUTO ROUTE FINDER</text>
   </g>
 
-  <!-- Card 3 -->
-  <g transform="translate(610, 8)">
-    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#52f3e8" stroke-opacity="0.32" stroke-width="1.2"/>
-    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fCyan)" class="glow3"/>
-    <circle cx="141" cy="48" r="22" fill="#0d2536" stroke="#52f3e8" stroke-opacity="0.45"/>
-    <path d="M 141 35 L 152 40 V 49 C 152 55.5 147 60 141 62 C 135 60 130 55.5 130 49 V 40 Z" fill="none" stroke="#52f3e8" stroke-width="2" stroke-linejoin="round"/>
-    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">SMART SHIELD</text>
-    <text x="141" y="117" text-anchor="middle" fill="#8caac6" font-size="12" class="fs">TUN · App Bypass · Iran Direct</text>
-    <rect x="65" y="135" width="152" height="26" rx="13" fill="#091f2d" stroke="#52f3e8" stroke-opacity="0.35"/>
-    <text x="141" y="152" text-anchor="middle" fill="#52f3e8" font-size="10" class="fp">MOBILE GATEWAY</text>
+  <g transform="translate(610, 12)" filter="url(#fcShadow)">
+    <rect x="0" y="7" width="278" height="208" rx="20" fill="#03131f" stroke="#52f3e8" stroke-opacity="0.24"/>
+    <g clip-path="url(#fcClip1)">
+      <rect x="0" y="0" width="278" height="208" rx="20" fill="url(#fcBgC)"/>
+      <polygon points="0,0 75,0 15,208 -60,208" fill="url(#glint)" class="sw3"/>
+    </g>
+    <rect x="0" y="0" width="278" height="208" rx="20" fill="none" stroke="#52f3e8" stroke-opacity="0.46" stroke-width="1.3"/>
+    <rect x="34" y="1" width="210" height="2.6" rx="1.3" fill="url(#topCyan)"/>
+    <g class="bob3">
+      <ellipse cx="139" cy="86" rx="24" ry="7" fill="#52f3e8" opacity="0.22"/>
+      <path d="M 139 28 L 164 39 V 59 C 164 74 153 84 139 89 V 28 Z" fill="#0ea5e9" fill-opacity="0.88"/>
+      <path d="M 139 28 L 114 39 V 59 C 114 74 125 84 139 89 V 28 Z" fill="#52f3e8" fill-opacity="0.92"/>
+      <path d="M 131 59 L 137 65 L 149 51" fill="none" stroke="#041524" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="139" y="124" text-anchor="middle" fill="#f5fbff" font-size="14.5" class="ft">SMART SHIELD</text>
+    <text x="139" y="146" text-anchor="middle" fill="#92b6d2" font-size="12" class="fs">TUN · App Bypass · Iran Direct</text>
+    <rect x="59" y="164" width="160" height="28" rx="14" fill="#082030" stroke="#52f3e8" stroke-opacity="0.48"/>
+    <text x="139" y="182" text-anchor="middle" fill="#52f3e8" font-size="10.2" class="fp">MOBILE GATEWAY</text>
   </g>
 
-  <!-- Card 4 -->
-  <g transform="translate(911, 8)">
-    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#905ecd" stroke-opacity="0.38" stroke-width="1.2"/>
-    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fPurp)" class="glow4"/>
-    <circle cx="141" cy="48" r="22" fill="#1a1534" stroke="#c084fc" stroke-opacity="0.5"/>
-    <rect x="131" y="38" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
-    <rect x="142.5" y="38" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
-    <rect x="131" y="49.5" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
-    <rect x="142.5" y="49.5" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
-    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">WINDOWS x64 &amp; OTA</text>
-    <text x="141" y="117" text-anchor="middle" fill="#9ea3c9" font-size="12" class="fs">Installer · MSI · Portable ZIP</text>
-    <rect x="65" y="135" width="152" height="26" rx="13" fill="#17122f" stroke="#c084fc" stroke-opacity="0.4"/>
-    <text x="141" y="152" text-anchor="middle" fill="#d8b4fe" font-size="10" class="fp">AUTO-UPDATE READY</text>
+  <g transform="translate(908, 12)" filter="url(#fcShadow)">
+    <rect x="0" y="7" width="278" height="208" rx="20" fill="#0e0920" stroke="#a855f7" stroke-opacity="0.28"/>
+    <g clip-path="url(#fcClip1)">
+      <rect x="0" y="0" width="278" height="208" rx="20" fill="url(#fcBgP)"/>
+      <polygon points="0,0 75,0 15,208 -60,208" fill="url(#glint)" class="sw4"/>
+    </g>
+    <rect x="0" y="0" width="278" height="208" rx="20" fill="none" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="34" y="1" width="210" height="2.6" rx="1.3" fill="url(#topPurp)"/>
+    <g class="bob4">
+      <ellipse cx="139" cy="86" rx="26" ry="7" fill="#c084fc" opacity="0.24"/>
+      <polygon points="116,42 137,37 137,58 116,58" fill="#52f3e8" fill-opacity="0.92"/>
+      <polygon points="141,36 164,31 164,58 141,58" fill="#c084fc" fill-opacity="0.92"/>
+      <polygon points="116,62 137,62 137,83 116,78" fill="#38bdf8" fill-opacity="0.88"/>
+      <polygon points="141,62 164,62 164,89 141,84" fill="#905ecd" fill-opacity="0.92"/>
+    </g>
+    <text x="139" y="124" text-anchor="middle" fill="#f8f5ff" font-size="14.5" class="ft">WINDOWS x64 &amp; OTA</text>
+    <text x="139" y="146" text-anchor="middle" fill="#a9a5d1" font-size="12" class="fs">Setup EXE · MSI · Portable</text>
+    <rect x="59" y="164" width="160" height="28" rx="14" fill="#181233" stroke="#c084fc" stroke-opacity="0.52"/>
+    <text x="139" y="182" text-anchor="middle" fill="#e9d5ff" font-size="10.2" class="fp">SHA-256 AUTO-UPDATE</text>
   </g>
 </svg>
