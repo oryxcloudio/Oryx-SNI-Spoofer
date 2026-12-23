@@ -47,7 +47,7 @@ if (-not (Test-Path -LiteralPath $exe)) {
 }
 
 Write-Host "Building the standalone update worker..."
-python -m PyInstaller --noconfirm --clean --onefile --windowed --noupx --name Oryx-SNI-Spoofer-Update --icon assets\icon.ico `
+python -m PyInstaller --noconfirm --clean --onefile --windowed --noupx --name Oryx-SNI-Spoofer-Update --icon (Join-Path $PSScriptRoot 'assets\icon.ico') `
     --paths $PSScriptRoot --distpath $distDir --workpath $WorkRoot --specpath $WorkRoot `
     (Join-Path $PSScriptRoot 'tools\update_worker.py')
 if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath (Join-Path $distDir 'Oryx-SNI-Spoofer-Update.exe'))) {
