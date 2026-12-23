@@ -1,200 +1,135 @@
 <div align="center">
 
-<img src="assets/icon.png" width="112" alt="Oryx-SNI-Spoofer icon">
+<picture>
+  <img src="assets/github/hero-banner.svg" width="100%" alt="Oryx-SNI-Spoofer v3.3.3 Hero Banner">
+</picture>
 
-# Oryx-SNI-Spoofer — Windows
+<br/>
 
-<p dir="rtl"><b>داشبورد شبکه یک‌کلیکی برای ویندوز: <code>Xray</code> با متد SNI Spoofing گروه Patterniha، به‌همراه موتور دوم سایفون روی وارپ</b></p>
+<p dir="rtl"><b>کلاینت اختصاصی، سریع و پایدار ویندوز با ۴ موتور مستقل (Xray SNI، PoW، Direct و Tor)، تست هوشمند SNI و آی‌پی تمیز، حالت TUN و آپدیت خودکار.</b></p>
+<p>Fast, resilient Windows multi-engine spoofing &amp; tunneling client powered by Xray + Patterniha SNI Core, Oryx PoW, Direct, and Tor with smart routing and auto-updates.</p>
 
-[![Version](https://img.shields.io/badge/version-3.3.3-2ea44f?style=flat-square)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](#دانلود-و-شروع-سریع)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/oryxcloudio/Oryx-SNI-Spoofer?style=flat-square&label=latest)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/oryxcloudio/Oryx-SNI-Spoofer/total?style=flat-square)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases)
+<br/>
 
-<p dir="rtl"><b>فارسی</b> · <a href="./README.en.md">English</a> · <a href="https://oryxcloudbot.seamlesss.ir/">آموزش قدم‌به‌قدم</a> · <a href="https://t.me/Oryxpln">کانال تلگرام</a></p>
+[![Download](https://img.shields.io/badge/DOWNLOAD-WINDOWS%20x64-0ea5e9?style=for-the-badge&logo=windows&logoColor=white&labelColor=091122)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-ORYXPLN-52f3e8?style=for-the-badge&logo=telegram&logoColor=050914&labelColor=091122)](https://t.me/Oryxpln)
+[![Website](https://img.shields.io/badge/WEBSITE-ORYX%20CLOUD-905ecd?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=091122)](https://oryxcloudbot.seamlesss.ir/)
+[![Version](https://img.shields.io/badge/VERSION-v3.3.3-a855f7?style=for-the-badge&labelColor=091122)](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/tag/v3.3.3)
 
-<img src="assets/readme/engine1-home.png" width="860" alt="صفحه خانه موتور ۱">
+![Windows](https://img.shields.io/badge/WINDOWS-10%20%2F%2011%20x64-0c1729?style=for-the-badge&labelColor=07111e)
+![Engines](https://img.shields.io/badge/ENGINES-XRAY%20%7C%20POW%20%7C%20DIRECT%20%7C%20TOR-0c1729?style=for-the-badge&labelColor=07111e)
+[![License](https://img.shields.io/badge/LICENSE-GPL--3.0-0c1729?style=for-the-badge&labelColor=07111e)](LICENSE)
+
+<br/><br/>
+
+<img src="assets/github/app-showcase.svg" width="100%" alt="Oryx-SNI-Spoofer Desktop Dashboard Preview">
 
 </div>
+
+<br/>
 
 <div dir="rtl">
 
-## فهرست
+## راهنمای فارسی
 
-- [معرفی](#معرفی)
-- [قابلیت‌ها](#قابلیتها)
-- [موتور ۱ — Xray و SNI Spoofing](#موتور-۱--xray-و-sni-spoofing)
-- [موتور ۲ — Oryx PoW سایفون روی وارپ](#موتور-۲--uac-pow-سایفون-روی-وارپ)
-- [دانلود و شروع سریع](#دانلود-و-شروع-سریع)
-- [ساخت از سورس](#ساخت-از-سورس)
-- [پرسش‌های رایج و رفع مشکل](#پرسشهای-رایج-و-رفع-مشکل)
-- [تازه‌های نسخه ۱.۱.۲](#تازههای-نسخه-۱۱۲)
-- [قدردانی](#قدردانی)
-- [مجوز](#مجوز)
+<div align="center">
+  <img src="assets/github/features-grid.svg" width="100%" alt="Oryx-SNI-Spoofer Features">
+</div>
 
-## معرفی
+<br/>
 
-‏Oryx-SNI-Spoofer Windows دو موتور کامل تونل را در یک برنامه دوزبانه (فارسی و انگلیسی، با چیدمان راست‌به‌چپ و چپ‌به‌راست) کنار هم قرار می‌دهد:
+### ویژگی‌های کلیدی
 
-| | موتور ۱ — <code>Xray</code> | موتور ۲ — <code>Oryx PoW</code> |
-|---|---|---|
-| هسته | <code>Xray</code> + هسته SNI Spoofing گروه Patterniha | <code>aether</code> (‏WARP / MASQUE) + <code>Psiphon</code> |
-| نیاز به کانفیگ | دارد (لیست پیشنهادی، کانفیگ خودتان یا سازنده کانفیگ) | ندارد |
-| مناسب برای | خطوط همراه اول و ایرانسل با فیلترینگ SNI | خطوطی که کانفیگ‌ها مدام از کار می‌افتند |
+- **۴ موتور کامل در یک برنامه (`Multi-Engine Core`):** جابه‌جایی سریع بین **Xray + Patterniha SNI Spoofing**، موتور بدون کانفیگ **Oryx PoW** (سایفون روی WARP)، موتور **Oryx Direct** (وایرگارد روی HTTP/2 و TLS مستقیم) و موتور **Oryx Tor** (با WebTunnel، Snowflake و obfs4).
+- **انتخاب خودکار بهترین مسیر و یابنده آی‌پی تمیز:** اسکن هوشمند لبه‌های Cloudflare، آزمایشگاه **SNI Lab**، سازنده کانفیگ **SNI Maker** و دریافت خودکار کلیدهای **ECH** بر اساس اپراتور (همراه اول، ایرانسل و خودکار).
+- **مسیریابی هوشمند و اشتراک‌گذاری (`Smart Routing`):** پشتیبانی از پروکسی خودکار ویندوز (با بازگردانی امن پس از قطع اتصال)، **حالت TUN** سراسری (`sing-box`)، عبور مستقیم برنامه‌ها (**App Bypass**)، عبور مستقیم سایت‌های ایرانی و **درگاه موبایل (Mobile Gateway)** برای اشتراک اتصال روی شبکه محلی.
+- **رابط کاربری مدرن و دوزبانه:** پشتیبانی کامل از زبان فارسی (RTL) و انگلیسی (LTR)، کارت اطلاعات آی‌پی عمومی، نمودار زنده سرعت دانلود و آپلود و لاگ زنده خوانا.
+- **بروزرسانی خودکار (`Auto-Updater`):** بررسی خودکار نسخه‌های جدید مستقیم از GitHub Releases همراه با اعتبارسنجی SHA-256.
 
-هر دو موتور پروکسی ویندوز را خودکار تنظیم می‌کنند و هنگام قطع اتصال، خروج یا بعد از کرش، وضعیت قبلی پروکسی و شبکه را بازمی‌گردانند.
+---
 
-## قابلیت‌ها
+### دانلود آخرین نسخه (ویندوز ۱۰ و ۱۱ — ۶۴ بیتی)
 
-**اتصال و مسیردهی**
-- پروفایل‌های کاملاً جدا برای **همراه اول**، **ایرانسل** و حالت **خودکار**؛ تغییر یکی هرگز دیگری را خراب نمی‌کند.
-- تونل محلی <code>SOCKS</code> و <code>HTTP</code> و تنظیم خودکار **پروکسی ویندوز** با بازگردانی امن.
-- **حالت TUN** سراسری با <code>sing-box</code> برای ترافیک TCP و UDP؛ پیش از اعلام اتصال، مسیر واقعی یوتیوب بررسی می‌شود و <code>ping</code> مستقیم می‌ماند تا تأخیر واقعی نمایش داده شود.
-- **درگاه موبایل** (‏Mobile Gateway): اشتراک اتصال با گوشی‌های همان شبکه، بدون تنظیم پروکسی یا آی‌پی ثابت روی گوشی، با لیست زنده دستگاه‌ها.
-- **عبور برنامه‌ها** (‏App Bypass): برنامه‌های انتخابی مستقیم وصل می‌شوند (در حالت TUN هم به قانون <code>sing-box</code> تبدیل می‌شود).
-- **سایت‌های ایرانی مستقیم** (به‌طور پیش‌فرض روشن): دامنه‌ها و آی‌پی‌های ایرانی از تونل رد نمی‌شوند.
-- **‏Mux به‌طور پیش‌فرض خاموش** است، چون طبق اندازه‌گیری مسیرهای SNI و ECH را خراب می‌کند؛ همچنان از تنظیمات قابل روشن‌شدن است.
+از بخش **[Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)** یکی از فایل‌های زیر را متناسب با نیاز خود دانلود کنید:
 
-**پیدا کردن مسیر سالم**
-- **دستیار شروع سریع**: اپراتور و رفتار فیلترینگ خط شما را تشخیص می‌دهد و کانفیگ سالم را پیدا و ذخیره می‌کند.
-- **حالت خودکار با انتخاب کیفیت**: بهترین گزینه‌ها را هم‌زمان تست می‌کند و بر اساس بارگذاری واقعی صفحه و سرعت انتخاب می‌کند، نه فقط پینگ.
-- **سازنده کانفیگ** (‏SNI Maker): لیست عمومی (پیش‌فرض لیست Patterniha) را می‌گیرد، همه را از داخل تونل واقعی تست می‌کند و سالم‌ها را نگه می‌دارد؛ با فیلتر کشور.
-- **‏SNI Lab** و جستجوگر SNI هوشمند بر اساس اپراتور، با تست‌های واقعی روی هر لبه.
-- **یابنده آی‌پی تمیز**: لبه‌های سالم قبلی Cloudflare را دوباره تست می‌کند و سپس رنج‌ها را با یک ClientHello واقعی بررسی می‌کند.
-- **کلیدهای ECH**: دریافت هم‌زمان از چند ریزالور و ذخیره برای هر دامنه.
-- **وارد کردن Gene Lab**: فایل <code>strategies.json</code> را وارد تنظیمات Pattern می‌کند، با استخر چندژنی یادگیرنده.
+| فایل دانلودی | مناسب برای |
+| :--- | :--- |
+| **`Oryx-SNI-Spoofer-Update-3.3.3.exe`** | **نصاب و آپدیتر گرافیکی کامل (پیشنهادی)** — نصب آفلاین با رابط فارسی/انگلیسی |
+| `Oryx-SNI-Spoofer-Windows-Setup.msi` | نصب‌کننده استاندارد Windows Installer |
+| `Oryx-SNI-Spoofer-Windows-Portable.zip` | نسخه پرتابل (بدون نیاز به نصب؛ کافیست اکسترکت و اجرا کنید) |
 
-**رابط کاربری و عیب‌یابی**
-- کارت آی‌پی عمومی با پرچم، اپراتور و ASN، شهر و منطقه زمانی (جستجوی سریع از چند منبع با حافظه موقت).
-- کارت مسیر فعال (کانفیگ، کشور، آی‌پی لبه، Fake SNI، نوع Spoof یا ECH) و آمار زنده دانلود، آپلود و تأخیر.
-- **لاگ زنده** خوانا و گروه‌بندی‌شده با خلاصه اتصال.
-- پنجره‌های **تنظیمات** ساده و حرفه‌ای (مسیر، SNI، DNS، مهلت‌ها، Fallback و هسته Pattern).
-- تأیید پیش از تعویض موتور هنگام اتصال، راهنماهای یک‌باره روی صفحه و بررسی نسخه جدید از GitHub Releases.
-- **بازنشانی یک‌باره نسخه ۱.۱.۱**: داده‌های قبلی حذف نمی‌شوند؛ به پوشه <code>Oryx-SNI-Spoofer.backup-before-1.1.1-&lt;time&gt;</code> در <code>%APPDATA%</code> منتقل می‌شوند تا برنامه تمیز و با دستیار شروع شود.
+<br/>
 
-## موتور ۱ — Xray و SNI Spoofing
+<div align="center">
+  <img src="assets/github/routing-pipeline.svg" width="100%" alt="End-to-End SNI Spoofing Pipeline">
+</div>
 
-‏<code>Xray</code> ترافیک را از هسته Patterniha عبور می‌دهد؛ این هسته دست‌دهی TLS را با یک Fake SNI به سمت یک لبه تمیز Cloudflare پنهان می‌کند.
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-maker.png" alt="سازنده کانفیگ"><br><sub>سازنده کانفیگ</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-lab.png" alt="آزمایشگاه SNI"><br><sub>آزمایشگاه SNI</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-tuning.png" alt="تنظیمات"><br><sub>تنظیمات</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/wizard.png" alt="دستیار شروع سریع"><br><sub>دستیار شروع سریع</sub></td>
-</tr>
-</table>
+### آموزش استفاده (مرحله به مرحله)
 
-## موتور ۲ — Oryx PoW سایفون روی وارپ
+1. **نصب یا اجرا:** فایل `Oryx-SNI-Spoofer-Update-3.3.3.exe` را اجرا و نصب کنید (یا نسخه پرتابل را اکسترکت کرده و `Oryx-SNI-Spoofer.exe` را با دسترسی Administrator باز کنید).
+2. **شروع سریع با دستیار:** در اولین اجرا، دستیار شروع سریع اپراتور خط شما را تشخیص می‌دهد و بهترین کانفیگ‌ها را آماده می‌کند.
+3. **انتخاب موتور دلخواه:** از بالای سایدبار می‌توانید بین **Xray** (کانفیگ با SNI Spoofing)، **PoW** (بدون نیاز به کانفیگ)، **Direct** و **Tor** جابه‌جا شوید.
+4. **اتصال و حالت TUN:** روی دکمه **اتصال** کلیک کنید. برای عبور ترافیک کل سیستم (بازی‌ها و نرم‌افزارها)، گزینه **TUN Mode** را فعال کنید.
+5. **به‌روز بمانید:** از صفحه **پشتیبانی و بروزرسانی (Support & Updates)** همیشه می‌توانید جدیدترین نسخه را مستقیم داخل برنامه بررسی و نصب کنید.
 
-بدون نیاز به کانفیگ: <code>aether</code> یک مسیر WARP (با MASQUE یا WireGuard و جستجوی آی‌پی تمیز) می‌سازد و <code>Psiphon</code> از داخل آن عبور می‌کند. کشور خروجی را انتخاب کنید یا روی «خودکار» بگذارید.
+---
 
-<table>
-<tr>
-<td colspan="2" align="center"><img src="assets/readme/engine2-home.png" alt="صفحه خانه موتور ۲"><br><sub>صفحه خانه موتور ۲</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-settings.png" alt="تنظیمات موتور ۲"><br><sub>تنظیمات موتور ۲</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-country.png" alt="انتخاب کشور خروجی"><br><sub>انتخاب کشور خروجی</sub></td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/github/support-banner.svg" width="100%" alt="Support Oryx-SNI-Spoofer">
+</div>
 
-گزینه‌ها: سایفون روی وارپ (پیش‌فرض)، فرگمنت HTTP/2، چند اتصال هم‌زمان MASQUE، انتخاب کم‌تأخیرترین آی‌پی و اولویت سایفون مستقیم.
+<br/>
 
-## دانلود و شروع سریع
+### حمایت مالی (Support)
 
-۱. بستهٔ <code>Oryx-SNI-Spoofer-Windows-Portable.zip</code> یا نصب‌کنندهٔ <code>Oryx-SNI-Spoofer-Windows-Setup.msi</code> را از **[صفحه Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)** دریافت کنید و هش فایل را با <code>SHA256SUMS.txt</code> بسنجید.<br>
-۲. فایل MSI را اجرا کنید یا کل بستهٔ Portable را در یک پوشهٔ جدا استخراج کنید.<br>
-۳. فایل <code>Oryx-SNI-Spoofer.exe</code> را اجرا کنید و پیام UAC ویندوز را تأیید کنید (دسترسی ادمین برای درایور Spoof، حالت TUN و درگاه لازم است).<br>
-۴. دستیار شروع سریع را دنبال کنید و دکمه **اتصال** را بزنید.
+برای کمک به پایداری، توسعه و رایگان ماندن پروژه **Oryx-SNI-Spoofer** می‌توانید از طریق شبکه‌های زیر حمایت کنید:
 
-نیازی به نصب پایتون نیست. آموزش کامل تصویری: **[oryxcloudbot.seamlesss.ir](https://oryxcloudbot.seamlesss.ir/)**
-
-## ساخت از سورس
-
-**پیش‌نیازها:** ویندوز ۱۰ یا ۱۱ نسخه x64، پایتون <code>3.11</code> یا <code>3.12</code>، Git، <code>Go 1.26+</code>، <code>Rust 1.88+</code>، ابزار ساخت Visual Studio با MSVC و Windows SDK، به‌همراه CMake، NASM و LLVM/libclang. دستورهای زیر را در Developer PowerShell نسخهٔ x64 اجرا کنید.
+| شبکه (Network) | آدرس کیف پول (Wallet Address) |
+| :--- | :--- |
+| **TRX (TRON / TRC20)** | `TRHTMgUp35azwYKB3HUfYSpUUWUZMeutgf` |
+| **TON (GRAM)** | `UQA-cwhNE5ErWmnctjCF0ktdtZMM1PmK5m4v8fehWAkmgjkR` |
 
 </div>
 
-```powershell
-git clone https://github.com/oryxcloudio/Oryx-SNI-Spoofer.git
-cd UAC-SNI-Spoofer-Windows
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-# -> dist\Oryx-SNI-Spoofer\Oryx-SNI-Spoofer.exe
-```
+---
 
-<div dir="rtl">
+## English Guide
 
-اسکریپت <code>build.ps1</code> وابستگی‌های <code>requirements.txt</code> را نصب می‌کند، <code>install-engine.ps1</code> را اجرا می‌کند و سپس PyInstaller را. <code>install-engine.ps1</code> پوشه <code>bin</code> را پر می‌کند (اگر فایلی با نسخه درست وجود داشته باشد، دوباره ساخته نمی‌شود):
+### Key Features
 
-| فایل | منبع |
-|---|---|
-| <code>xray.exe</code> | ریلیز رسمی <code>Xray-core 26.11.9</code> با هش SHA-256 ثابت |
-| <code>geoip.dat</code>، <code>geosite.dat</code> | فایل‌های موجود در <code>bin</code> یا، در نصب تازه، ریلیز <code>Xray-core 26.3.27</code> با هش SHA-256 ثابت |
-| <code>sing-box.exe</code>، <code>libcronet.dll</code> | ریلیز <code>sing-box 1.13.14</code> با هش SHA-256 ثابت |
-| <code>uac-psiphon.exe</code> | ساخت با <code>go build</code> از پوشه <code>pow_helper</code> (وابستگی‌ها با <code>go.sum</code>) |
-| <code>aether.exe</code> | ساخت بومی ویندوز از نسخهٔ ثابت PoW اندروید در <code>core/aether</code> و <code>core/quiche</code>، شامل مسیرهای H3 و پشتیبانی از مخزن گواهی ویندوز |
-| <code>uac-direct.exe</code>، <code>uac-direct-xray.exe</code>، <code>uac-direct-mask.exe</code> | ساخت بومی از <code>core/direct</code> و دریافت Xray و ByeDPI با بررسی هش |
-| <code>uac-pow-guard.exe</code>، <code>uac-direct-guard.exe</code> | ساخت helper فیلترینگ ویندوز از <code>tools/pow-guard.c</code> با MSVC |
+- **4-Engine Architecture:** Switch seamlessly between **Xray + Patterniha SNI Spoofing**, configless **Oryx PoW** (Psiphon over WARP/MASQUE), **Oryx Direct** (WireGuard over HTTP/2 or TLS), and **Oryx Tor** (WebTunnel, Snowflake, obfs4).
+- **SNI Lab, Maker & Clean IP Finder:** Carrier-aware Cloudflare clean IP scanning, real tunnel quality testing, ECH key fetching, and automatic route ranking.
+- **Smart Shield & Routing:** Automatic Windows System Proxy with safe restore, system-wide **TUN mode** (`sing-box`), **App Bypass**, Iranian sites direct routing, and **Mobile Gateway** LAN sharing.
+- **Modern Bilingual UI:** Full Persian (RTL) & English (LTR) interface, live traffic telemetry, Public IP card, and grouped Live Logs.
+- **Verified Auto-Updater:** Built-in GitHub Releases updater with SHA-256 checksum verification.
 
-اجرای مستقیم از سورس: <code>pip install -r requirements.txt</code>، سپس <code>install-engine.ps1</code> و در آخر <code>python main.py</code>.
+### Download Latest Release (Windows 10/11 x64)
 
-برای ساخت بسته‌های انتشار، WiX را با <code>dotnet tool install --global wix --version 6.0.2</code> نصب و <code>release.ps1</code> را اجرا کنید. هر دو بستهٔ Windows x64 و هش آن‌ها در <code>github_release</code> قرار می‌گیرند. هر دو بسته را به انتشار GitHub با تگ <code>v&lt;version&gt;</code> پیوست کنید. به‌روزرسانی داخل برنامه حجم و هش اعلام‌شده در GitHub را بررسی می‌کند. کاربران نسخه‌های Portable قدیمی با استخراج یک بستهٔ Portable جدید به به‌روزرسانی داخل برنامه دسترسی پیدا می‌کنند. تنظیمات هر دو نسخه در <code>%APPDATA%\Oryx-SNI-Spoofer</code> ذخیره می‌شوند.
+Download the latest build from the **[Releases](https://github.com/oryxcloudio/Oryx-SNI-Spoofer/releases/latest)** page:
 
-## پرسش‌های رایج و رفع مشکل
+1. **Graphical Installer & Updater (Recommended):** `Oryx-SNI-Spoofer-Update-3.3.3.exe`
+2. **Standard MSI Package:** `Oryx-SNI-Spoofer-Windows-Setup.msi`
+3. **Portable Archive (No Install):** `Oryx-SNI-Spoofer-Windows-Portable.zip`
 
-<details><summary><b>موتور ۱ وصل نمی‌شود.</b></summary>
+### Quick Start
 
-دستیار شروع سریع را دوباره اجرا کنید، اپراتور را دستی انتخاب کنید و حالت خودکار را امتحان کنید. با سازنده کانفیگ یا یابنده آی‌پی تمیز مسیرها را تازه کنید. اگر کانفیگ‌ها مدام از کار می‌افتند، موتور ۲ را امتحان کنید.
-</details>
+1. **Install or Extract:** Run `Oryx-SNI-Spoofer-Update-3.3.3.exe`, or extract the portable ZIP and launch `Oryx-SNI-Spoofer.exe` as Administrator.
+2. **Select Engine:** Switch between **Xray**, **PoW**, **Direct**, and **Tor** from the top sidebar switcher.
+3. **Connect:** Click **Connect** to establish your tunnel; toggle **TUN Mode** or **App Bypass** as needed.
+4. **Stay Updated:** Open **Support & Updates** inside the app to check for new official releases automatically.
 
-<details><summary><b>کدام حالت پروکسی را انتخاب کنم؟</b></summary>
+---
 
-‏<code>Windows Proxy</code> برای مرورگرها و بیشتر برنامه‌ها کافی است. برای بازی‌ها و برنامه‌هایی که پروکسی سیستم را نمی‌شناسند از <code>TUN</code> استفاده کنید.
-</details>
+### Support & Updates | پشتیبانی و اطلاعیه‌ها
 
-<details><summary><b>پینگ در CMD تأخیر واقعی را نشان می‌دهد؛ یعنی تونل خاموش است؟</b></summary>
+- **Telegram Channel:** [t.me/Oryxpln](https://t.me/Oryxpln)
+- **Official Website:** [oryxcloudbot.seamlesss.ir](https://oryxcloudbot.seamlesss.ir/)
+- **Source Code:** [github.com/oryxcloudio/Oryx-SNI-Spoofer](https://github.com/oryxcloudio/Oryx-SNI-Spoofer)
 
-خیر. ICMP از SOCKS، VLESS و Trojan عبور نمی‌کند، به همین دلیل <code>ping</code> عمداً مستقیم ارسال می‌شود.
-</details>
+<br/>
 
-<details><summary><b>بعد از به‌روزرسانی به ۱.۱.۱ تنظیمات قبلی‌ام نیست.</b></summary>
-
-این بازنشانی یک‌باره نسخه ۱.۱.۱ است. همه‌چیز به پوشه <code>Oryx-SNI-Spoofer.backup-before-1.1.1-&lt;time&gt;</code> در <code>%APPDATA%</code> منتقل شده و چیزی حذف نشده است. این کار دیگر تکرار نمی‌شود.
-</details>
-
-<details><summary><b>بعد از کرش برنامه اینترنت کار نمی‌کند.</b></summary>
-
-برنامه را یک بار باز و سپس خارج کنید؛ وضعیت ذخیره‌شده پروکسی و درگاه ویندوز خودکار بازگردانده می‌شود.
-</details>
-
-## تازه‌های نسخه ۱.۱.۲
-
-- دریافت خودکار کلید WARP با مسیر ‏OOB (‏<code>keyfetch-net</code> / SChannel) برای شبکه‌هایی مثل AS48944؛ محافظ TUN و رزرو پورت پروکسی.
-- موتور دوم **‏Oryx PoW** (سایفون روی وارپ) با تنظیمات، انتخاب کشور خروجی و گزینه‌های سرعت.
-- دستیار شروع سریع، راهنماهای روی صفحه و سایت آموزش تصویری کامل.
-- انتخاب حالت خودکار بر اساس کیفیت واقعی (بارگذاری صفحه و سرعت) بین گزینه‌های تست‌شده هم‌زمان.
-- عبور مستقیم سایت‌های ایرانی و خاموش بودن Mux به‌طور پیش‌فرض.
-- نمایش سریع‌تر آی‌پی عمومی (چند منبع، با حافظه موقت).
-- یابنده آی‌پی تمیز، حافظه کلید ECH، جستجوگر SNI و وارد کردن Gene Lab.
-- بازنشانی یک‌باره داده‌ها برای شروع تمیز (داده‌های قبلی به پوشه پشتیبان منتقل می‌شوند).
-- ساخت کامل از یک کلون تازه (شامل <code>aether</code> و <code>uac-psiphon</code>) فقط با <code>build.ps1</code>.
-
-## قدردانی
-
-- تشکر ویژه از گروه **Patterniha** برای ابداع و معرفی این متد SNI Spoofing. سورس اصلی و مجوز GPL-3.0 آن در <code>third_party/patterniha_sni_spoofing/</code> قرار دارد.
-- ‏[**Xray-core**](https://github.com/XTLS/Xray-core): هسته تونل.
-- ‏[**sing-box**](https://github.com/SagerNet/sing-box) نسخه <code>1.13.14</code> از SagerNet: حالت TUN؛ مجوز آن در <code>bin/sing-box-LICENSE</code> همراه برنامه است.
-- ‏[**Psiphon tunnel-core**](https://github.com/Psiphon-Labs/psiphon-tunnel-core): لایه داخلی موتور ۲ (‏<code>pow_helper</code>).
-- ‏**aether**: کلاینت WARP و MASQUE از مخزن [UAC-SNI-Spoofer-Android](https://github.com/oryxcloudio/Oryx-SNI-Spoofer) با مجوز AGPL-3.0-only.
-
-## مجوز
-
-این پروژه تحت مجوز **GNU General Public License v3.0** منتشر شده است؛ متن کامل در [LICENSE](LICENSE) و [NOTICE](NOTICE). استفاده، مطالعه و تغییر نرم‌افزار آزاد است، اما نسخه‌های تغییر‌یافته‌ای که منتشر می‌شوند باید تحت همان مجوز GPL-3.0 باشند و سورس آن‌ها در دسترس قرار گیرد. اعتبار گروه Patterniha نباید از این پروژه یا نسخه‌های مشتق حذف شود.
-
+<div align="center">
+  <sub>© 2026 Oryx Software Org • Windows Client for <b>Oryx-SNI-Spoofer</b> under the GPL-3.0 License.</sub>
 </div>
-
-<div align="center"><sub>Copyright © 2026 oryxcloudio</sub></div>

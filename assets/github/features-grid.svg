@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" width="1200" height="195" role="img" aria-label="Oryx-SNI-Spoofer Key Features">
+  <defs>
+    <linearGradient id="fCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091324"/>
+      <stop offset="100%" stop-color="#0d0d22"/>
+    </linearGradient>
+    <linearGradient id="fCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#52f3e8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="fPurp" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#905ecd" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .ft {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 800; letter-spacing: 1px; }}
+    .fs {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 500; }}
+    .fp {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 700; letter-spacing: 1px; }}
+    .glow1 {{ animation: gPulse 3.6s ease-in-out infinite; }}
+    .glow2 {{ animation: gPulse 3.6s ease-in-out 0.9s infinite; }}
+    .glow3 {{ animation: gPulse 3.6s ease-in-out 1.8s infinite; }}
+    .glow4 {{ animation: gPulse 3.6s ease-in-out 2.7s infinite; }}
+    @keyframes gPulse {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}
+  </style>
+
+  <!-- Card 1 -->
+  <g transform="translate(8, 8)">
+    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#52f3e8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fCyan)" class="glow1"/>
+    <circle cx="141" cy="48" r="22" fill="#0d2536" stroke="#52f3e8" stroke-opacity="0.45"/>
+    <path d="M 141 35 L 152 41.5 L 152 54.5 L 141 61 L 130 54.5 L 130 41.5 Z" fill="none" stroke="#52f3e8" stroke-width="2"/>
+    <circle cx="141" cy="48" r="3.2" fill="#52f3e8"/>
+    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">MULTI-ENGINE CORE</text>
+    <text x="141" y="117" text-anchor="middle" fill="#8caac6" font-size="12" class="fs">Xray · PoW · Direct · Tor</text>
+    <rect x="65" y="135" width="152" height="26" rx="13" fill="#091f2d" stroke="#52f3e8" stroke-opacity="0.35"/>
+    <text x="141" y="152" text-anchor="middle" fill="#52f3e8" font-size="10" class="fp">4 TUNNEL ENGINES</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(309, 8)">
+    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#905ecd" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fPurp)" class="glow2"/>
+    <circle cx="141" cy="48" r="22" fill="#1a1534" stroke="#c084fc" stroke-opacity="0.5"/>
+    <path d="M 131 54 L 137 42 L 143 51 L 149 39 L 153 46" fill="none" stroke="#c084fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">SNI LAB &amp; CLEAN IP</text>
+    <text x="141" y="117" text-anchor="middle" fill="#9ea3c9" font-size="12" class="fs">Fake SNI · ECH · Quality Pick</text>
+    <rect x="65" y="135" width="152" height="26" rx="13" fill="#17122f" stroke="#c084fc" stroke-opacity="0.4"/>
+    <text x="141" y="152" text-anchor="middle" fill="#d8b4fe" font-size="10" class="fp">AUTO ROUTE FINDER</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(610, 8)">
+    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#52f3e8" stroke-opacity="0.32" stroke-width="1.2"/>
+    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fCyan)" class="glow3"/>
+    <circle cx="141" cy="48" r="22" fill="#0d2536" stroke="#52f3e8" stroke-opacity="0.45"/>
+    <path d="M 141 35 L 152 40 V 49 C 152 55.5 147 60 141 62 C 135 60 130 55.5 130 49 V 40 Z" fill="none" stroke="#52f3e8" stroke-width="2" stroke-linejoin="round"/>
+    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">SMART SHIELD</text>
+    <text x="141" y="117" text-anchor="middle" fill="#8caac6" font-size="12" class="fs">TUN · App Bypass · Iran Direct</text>
+    <rect x="65" y="135" width="152" height="26" rx="13" fill="#091f2d" stroke="#52f3e8" stroke-opacity="0.35"/>
+    <text x="141" y="152" text-anchor="middle" fill="#52f3e8" font-size="10" class="fp">MOBILE GATEWAY</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(911, 8)">
+    <rect width="282" height="178" rx="18" fill="url(#fCardBg)" stroke="#905ecd" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="44" y="1" width="194" height="2.4" rx="1.2" fill="url(#fPurp)" class="glow4"/>
+    <circle cx="141" cy="48" r="22" fill="#1a1534" stroke="#c084fc" stroke-opacity="0.5"/>
+    <rect x="131" y="38" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
+    <rect x="142.5" y="38" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
+    <rect x="131" y="49.5" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
+    <rect x="142.5" y="49.5" width="8.5" height="8.5" rx="1.5" fill="none" stroke="#c084fc" stroke-width="1.8"/>
+    <text x="141" y="96" text-anchor="middle" fill="#f3fbff" font-size="14" class="ft">WINDOWS x64 &amp; OTA</text>
+    <text x="141" y="117" text-anchor="middle" fill="#9ea3c9" font-size="12" class="fs">Installer · MSI · Portable ZIP</text>
+    <rect x="65" y="135" width="152" height="26" rx="13" fill="#17122f" stroke="#c084fc" stroke-opacity="0.4"/>
+    <text x="141" y="152" text-anchor="middle" fill="#d8b4fe" font-size="10" class="fp">AUTO-UPDATE READY</text>
+  </g>
+</svg>
