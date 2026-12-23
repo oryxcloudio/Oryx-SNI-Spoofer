@@ -1,0 +1,84 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs"
+     xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="Oryx-SNI-Spoofer" Manufacturer="Oryx" Version="$(var.Version)" Codepage="65001"
+           UpgradeCode="$(var.UpgradeCode)" Scope="perMachine" Compressed="yes" InstallerVersion="500">
+    <MajorUpgrade Schedule="afterInstallExecute" AllowSameVersionUpgrades="yes"
+                  DowngradeErrorMessage="A newer version of Oryx-SNI-Spoofer is already installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <UIRef Id="OryxInstallerOptions" />
+    <Icon Id="OryxProduct.ico" SourceFile="$(var.BrandAssets)\OryxProduct.ico" />
+    <Property Id="ARPPRODUCTICON" Value="OryxProduct.ico" />
+    <Property Id="WixUnelevatedShellExecTarget" Value="[#ApplicationFile]" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
+    <SetProperty Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Action="SetLaunchTextEnglish"
+                 Value="Launch Oryx-SNI-Spoofer" Before="CostFinalize" Sequence="ui"
+                 Condition="UILevel = 5 AND NOT Installed AND UserLanguageID &lt;&gt; 1065" />
+    <SetProperty Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Action="SetLaunchTextPersian"
+                 Value="اجرای Oryx-SNI-Spoofer" Before="CostFinalize" Sequence="ui"
+                 Condition="UILevel = 5 AND NOT Installed AND UserLanguageID = 1065" />
+    <CustomAction Id="LaunchOryxFromShell" BinaryRef="Wix4UtilCA_$(sys.BUILDARCHSHORT)"
+                  DllEntry="WixUnelevatedShellExec" Execute="immediate" Return="ignore" />
+    <Property Id="PREVIOUSINSTALLFOLDER" Secure="yes">
+      <RegistrySearch Id="PreviousInstallFolder" Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer"
+                      Name="InstallFolder" Type="raw" Bitness="always64" />
+    </Property>
+    <SetProperty Id="INSTALLFOLDER" Value="[PREVIOUSINSTALLFOLDER]" Before="CostFinalize"
+                 Sequence="both" Condition="PREVIOUSINSTALLFOLDER AND NOT INSTALLFOLDER" />
+    <SetProperty Id="ARPINSTALLLOCATION" Value="[INSTALLFOLDER]" After="CostFinalize" Sequence="execute" />
+    <?foreach Kind in DESKTOP;STARTMENU ?>
+      <Property Id="UAC_$(var.Kind)_SHORTCUT" Secure="yes" />
+      <Property Id="SAVED_$(var.Kind)_SHORTCUT" Secure="yes">
+        <RegistrySearch Id="Saved$(var.Kind)Preference" Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer"
+                        Name="$(var.Kind)Shortcut" Type="raw" Bitness="always64" />
+      </Property>
+      <SetProperty Id="UAC_$(var.Kind)_SHORTCUT" Action="Load$(var.Kind)Preference"
+                   Value="[SAVED_$(var.Kind)_SHORTCUT]" After="AppSearch" Sequence="both"
+                   Condition="NOT UAC_$(var.Kind)_SHORTCUT AND SAVED_$(var.Kind)_SHORTCUT" />
+      <SetProperty Id="UAC_$(var.Kind)_SHORTCUT" Action="Default$(var.Kind)Preference" Value="1"
+                   After="Load$(var.Kind)Preference" Sequence="both" Condition="NOT UAC_$(var.Kind)_SHORTCUT" />
+      <SetProperty Id="UI_$(var.Kind)_CHECKED" Value="1" Before="CostFinalize" Sequence="ui"
+                   Condition="UAC_$(var.Kind)_SHORTCUT = &quot;1&quot;" />
+    <?endforeach?>
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="Oryx-SNI-Spoofer" />
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+    <StandardDirectory Id="DesktopFolder" />
+    <Feature Id="DesktopApplication" Title="Oryx-SNI-Spoofer" Level="1">
+      <ComponentGroupRef Id="DesktopFiles" />
+      <ComponentRef Id="DesktopShortcutComponent" />
+      <ComponentRef Id="StartMenuShortcutComponent" />
+    </Feature>
+  </Package>
+  <Fragment>
+    <ComponentGroup Id="DesktopFiles" Directory="INSTALLFOLDER">
+      <Component Id="ApplicationExe" Guid="$(var.AppComponent)" Bitness="always64">
+        <File Id="ApplicationFile" Source="$(var.Payload)\Oryx-SNI-Spoofer.exe" KeyPath="yes" />
+        <RegistryValue Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer" Name="InstallFolder"
+                       Type="string" Value="[INSTALLFOLDER]" />
+        <?foreach Kind in DESKTOP;STARTMENU ?>
+          <RegistryValue Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer" Name="$(var.Kind)Shortcut"
+                         Type="string" Value="[UAC_$(var.Kind)_SHORTCUT]" />
+        <?endforeach?>
+      </Component>
+      <Files Include="$(var.Payload)\**">
+        <Exclude Files="$(var.Payload)\Oryx-SNI-Spoofer.exe;$(var.Payload)\oryx-package.json" />
+      </Files>
+    </ComponentGroup>
+    <Component Id="DesktopShortcutComponent" Directory="DesktopFolder" Bitness="always64" Transitive="yes"
+               Guid="{2A8C91F4-6E31-4B80-A5D2-8F41C9E73332}" Condition="UAC_DESKTOP_SHORTCUT = &quot;1&quot;">
+      <Shortcut Id="DesktopShortcut" Name="Oryx-SNI-Spoofer" Advertise="no"
+                Target="[#ApplicationFile]" WorkingDirectory="INSTALLFOLDER" Icon="OryxProduct.ico" IconIndex="0" />
+      <RegistryValue Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer" Name="DesktopLinkInstalled"
+                     Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+    <Component Id="StartMenuShortcutComponent" Directory="ProgramMenuFolder" Bitness="always64" Transitive="yes"
+               Guid="{9D4E7B2A-1F53-4C92-B8E1-6A29D4F53333}" Condition="UAC_STARTMENU_SHORTCUT = &quot;1&quot;">
+      <Shortcut Id="StartShortcut" Name="Oryx-SNI-Spoofer" Advertise="no"
+                Target="[#ApplicationFile]" WorkingDirectory="INSTALLFOLDER" Icon="OryxProduct.ico" IconIndex="0" />
+      <RegistryValue Root="HKLM" Key="Software\Oryx\Oryx-SNI-Spoofer" Name="StartLinkInstalled"
+                     Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+  </Fragment>
+</Wix>
