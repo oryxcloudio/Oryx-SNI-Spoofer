@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" width="1200" height="315" role="img" aria-label="Oryx-SNI-Spoofer 4-Engine 3D Comparison Matrix">
+  <defs>
+    <linearGradient id="mStage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030711"/>
+      <stop offset="50%" stop-color="#071020"/>
+      <stop offset="100%" stop-color="#0d0820"/>
+    </linearGradient>
+    <linearGradient id="mRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#1ee888" stop-opacity="0.55"/>
+      <stop offset="68%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="mc1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2034"/>
+      <stop offset="100%" stop-color="#060f1d"/>
+    </linearGradient>
+    <linearGradient id="mc2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082422"/>
+      <stop offset="100%" stop-color="#051118"/>
+    </linearGradient>
+    <linearGradient id="mc3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1c36"/>
+      <stop offset="100%" stop-color="#060d1f"/>
+    </linearGradient>
+    <linearGradient id="mc4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191036"/>
+      <stop offset="100%" stop-color="#08081b"/>
+    </linearGradient>
+    <linearGradient id="mGlint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="mcClip"><rect x="0" y="0" width="272" height="222" rx="18"/></clipPath>
+    <filter id="mShad" x="-14%" y="-12%" width="128%" height="136%">
+      <feDropShadow dx="0" dy="12" stdDeviation="9" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+    <filter id="mBloom" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mh {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 800; letter-spacing: 2px; }}
+    .mt {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 900; }}
+    .ml {{ font-family: 'JetBrains Mono', Consolas, monospace; font-weight: 700; letter-spacing: 0.8px; }}
+    .mv {{ font-family: 'Segoe UI', Inter, sans-serif; font-weight: 600; }}
+    .mb1 {{ animation: mBob 4.6s ease-in-out infinite; }}
+    .mb2 {{ animation: mBob 4.6s ease-in-out 1.15s infinite; }}
+    .mb3 {{ animation: mBob 4.6s ease-in-out 2.3s infinite; }}
+    .mb4 {{ animation: mBob 4.6s ease-in-out 3.45s infinite; }}
+    .mp1 {{ animation: mPulse 2.2s ease-in-out infinite; }}
+    .mp2 {{ animation: mPulse 2.2s ease-in-out 0.55s infinite; }}
+    .mp3 {{ animation: mPulse 2.2s ease-in-out 1.1s infinite; }}
+    .mp4 {{ animation: mPulse 2.2s ease-in-out 1.65s infinite; }}
+    .ms1 {{ animation: mSw 7.2s ease-in-out infinite; }}
+    .ms2 {{ animation: mSw 7.2s ease-in-out 1.8s infinite; }}
+    .ms3 {{ animation: mSw 7.2s ease-in-out 3.6s infinite; }}
+    .ms4 {{ animation: mSw 7.2s ease-in-out 5.4s infinite; }}
+    @keyframes mBob {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-4px); }} }}
+    @keyframes mPulse {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
+    @keyframes mSw {{ 0%, 62% {{ transform: translateX(-180px); opacity: 0; }} 78% {{ opacity: 1; }} 100% {{ transform: translateX(340px); opacity: 0; }} }}
+  </style>
+
+  <rect x="2" y="2" width="1196" height="311" rx="22" fill="url(#mStage)" stroke="url(#mRim)" stroke-width="1.5"/>
+  <rect x="260" y="2" width="680" height="2" fill="url(#mRim)"/>
+  <text x="600" y="31" text-anchor="middle" fill="#9bc0dc" font-size="11.5" class="mh">4-ENGINE ARCHITECTURE MATRIX  •  ONE-CLICK SWITCHING</text>
+
+  <!-- CARD 1: ENGINE 1 XRAY -->
+  <g transform="translate(22, 46)" filter="url(#mShad)">
+    <rect x="0" y="6" width="272" height="222" rx="18" fill="#03121e" stroke="#52f3e8" stroke-opacity="0.22"/>
+    <g clip-path="url(#mcClip)">
+      <rect width="272" height="222" rx="18" fill="url(#mc1)"/>
+      <polygon points="0,0 70,0 12,222 -58,222" fill="url(#mGlint)" class="ms1"/>
+    </g>
+    <rect width="272" height="222" rx="18" fill="none" stroke="#52f3e8" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="26" y="1" width="220" height="2.4" fill="#52f3e8"/>
+    <g class="mb1">
+      <circle cx="34" cy="34" r="16" fill="#082d3b" stroke="#52f3e8" stroke-width="1.3"/>
+      <path d="M 34 24 L 42 28 V 35 C 42 40 38 43 34 45 C 30 43 26 40 26 35 V 28 Z" fill="#52f3e8"/>
+    </g>
+    <text x="60" y="31" fill="#52f3e8" font-size="10" class="ml">ENGINE 01</text>
+    <text x="60" y="48" fill="#ffffff" font-size="16" class="mt">Xray SNI</text>
+    <circle cx="248" cy="34" r="4.5" fill="#52f3e8" class="mp1" filter="url(#mBloom)"/>
+    <line x1="18" y1="64" x2="254" y2="64" stroke="#52f3e8" stroke-opacity="0.2"/>
+    <text x="18" y="84" fill="#6f9bb8" font-size="9.5" class="ml">CORE</text>
+    <text x="18" y="101" fill="#e6f7ff" font-size="12.2" class="mv">Xray + Patterniha SNI Core</text>
+    <text x="18" y="126" fill="#6f9bb8" font-size="9.5" class="ml">CONFIGS</text>
+    <text x="18" y="143" fill="#bce8f8" font-size="12" class="mv">Built-in, Custom or SNI Maker</text>
+    <text x="18" y="168" fill="#6f9bb8" font-size="9.5" class="ml">BEST FOR</text>
+    <rect x="16" y="177" width="240" height="30" rx="10" fill="#072433" stroke="#52f3e8" stroke-opacity="0.38"/>
+    <text x="136" y="196" text-anchor="middle" fill="#7ffbf2" font-size="11.2" class="mv">MCI &amp; IranCell SNI Filtering</text>
+  </g>
+
+  <!-- CARD 2: ENGINE 2 ORYX POW -->
+  <g transform="translate(316, 46)" filter="url(#mShad)">
+    <rect x="0" y="6" width="272" height="222" rx="18" fill="#031715" stroke="#1ee888" stroke-opacity="0.24"/>
+    <g clip-path="url(#mcClip)">
+      <rect width="272" height="222" rx="18" fill="url(#mc2)"/>
+      <polygon points="0,0 70,0 12,222 -58,222" fill="url(#mGlint)" class="ms2"/>
+    </g>
+    <rect width="272" height="222" rx="18" fill="none" stroke="#1ee888" stroke-opacity="0.54" stroke-width="1.3"/>
+    <rect x="26" y="1" width="220" height="2.4" fill="#1ee888"/>
+    <g class="mb2">
+      <circle cx="34" cy="34" r="16" fill="#073126" stroke="#1ee888" stroke-width="1.3"/>
+      <polygon points="34,23 44,29 34,35 24,29" fill="#86ffc6"/>
+      <polygon points="24,29 34,35 34,45 24,39" fill="#1ee888"/>
+      <polygon points="44,29 34,35 34,45 44,39" fill="#0d9464"/>
+    </g>
+    <text x="60" y="31" fill="#1ee888" font-size="10" class="ml">ENGINE 02</text>
+    <text x="60" y="48" fill="#ffffff" font-size="16" class="mt">Oryx PoW</text>
+    <circle cx="248" cy="34" r="4.5" fill="#1ee888" class="mp2" filter="url(#mBloom)"/>
+    <line x1="18" y1="64" x2="254" y2="64" stroke="#1ee888" stroke-opacity="0.2"/>
+    <text x="18" y="84" fill="#6ea998" font-size="9.5" class="ml">CORE</text>
+    <text x="18" y="101" fill="#e6fff5" font-size="12.2" class="mv">Aether WARP/MASQUE + Psiphon</text>
+    <text x="18" y="126" fill="#6ea998" font-size="9.5" class="ml">CONFIGS</text>
+    <text x="18" y="143" fill="#9ffbd0" font-size="12" class="mv">Configless · Zero Setup Needed</text>
+    <text x="18" y="168" fill="#6ea998" font-size="9.5" class="ml">BEST FOR</text>
+    <rect x="16" y="177" width="240" height="30" rx="10" fill="#072a21" stroke="#1ee888" stroke-opacity="0.4"/>
+    <text x="136" y="196" text-anchor="middle" fill="#86ffc6" font-size="11.2" class="mv">Lines Where Configs Keep Dying</text>
+  </g>
+
+  <!-- CARD 3: ENGINE 3 ORYX DIRECT -->
+  <g transform="translate(610, 46)" filter="url(#mShad)">
+    <rect x="0" y="6" width="272" height="222" rx="18" fill="#041022" stroke="#38bdf8" stroke-opacity="0.24"/>
+    <g clip-path="url(#mcClip)">
+      <rect width="272" height="222" rx="18" fill="url(#mc3)"/>
+      <polygon points="0,0 70,0 12,222 -58,222" fill="url(#mGlint)" class="ms3"/>
+    </g>
+    <rect width="272" height="222" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="26" y="1" width="220" height="2.4" fill="#38bdf8"/>
+    <g class="mb3">
+      <circle cx="34" cy="34" r="16" fill="#0a2744" stroke="#38bdf8" stroke-width="1.3"/>
+      <polygon points="36,22 26,35 33,35 31,46 42,32 35,32" fill="#38bdf8"/>
+    </g>
+    <text x="60" y="31" fill="#38bdf8" font-size="10" class="ml">ENGINE 03</text>
+    <text x="60" y="48" fill="#ffffff" font-size="16" class="mt">Oryx Direct</text>
+    <circle cx="248" cy="34" r="4.5" fill="#38bdf8" class="mp3" filter="url(#mBloom)"/>
+    <line x1="18" y1="64" x2="254" y2="64" stroke="#38bdf8" stroke-opacity="0.2"/>
+    <text x="18" y="84" fill="#739ac2" font-size="9.5" class="ml">CORE</text>
+    <text x="18" y="101" fill="#e6f4ff" font-size="12.2" class="mv">WireGuard H2 / TLS + DNS Lab</text>
+    <text x="18" y="126" fill="#739ac2" font-size="9.5" class="ml">CONFIGS</text>
+    <text x="18" y="143" fill="#bae6fd" font-size="12" class="mv">Configless · Direct Site Routing</text>
+    <text x="18" y="168" fill="#739ac2" font-size="9.5" class="ml">BEST FOR</text>
+    <rect x="16" y="177" width="240" height="30" rx="10" fill="#08223d" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="136" y="196" text-anchor="middle" fill="#93ddff" font-size="11.2" class="mv">Low-Latency Direct Connections</text>
+  </g>
+
+  <!-- CARD 4: ENGINE 4 ORYX TOR -->
+  <g transform="translate(904, 46)" filter="url(#mShad)">
+    <rect x="0" y="6" width="272" height="222" rx="18" fill="#0f0722" stroke="#c084fc" stroke-opacity="0.26"/>
+    <g clip-path="url(#mcClip)">
+      <rect width="272" height="222" rx="18" fill="url(#mc4)"/>
+      <polygon points="0,0 70,0 12,222 -58,222" fill="url(#mGlint)" class="ms4"/>
+    </g>
+    <rect width="272" height="222" rx="18" fill="none" stroke="#c084fc" stroke-opacity="0.56" stroke-width="1.3"/>
+    <rect x="26" y="1" width="220" height="2.4" fill="#c084fc"/>
+    <g class="mb4">
+      <circle cx="34" cy="34" r="16" fill="#231242" stroke="#c084fc" stroke-width="1.3"/>
+      <circle cx="34" cy="34" r="10" fill="none" stroke="#e9d5ff" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="5.5" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+      <circle cx="34" cy="34" r="2.2" fill="#ffffff"/>
+    </g>
+    <text x="60" y="31" fill="#d8b4fe" font-size="10" class="ml">ENGINE 04</text>
+    <text x="60" y="48" fill="#ffffff" font-size="16" class="mt">Oryx Tor</text>
+    <circle cx="248" cy="34" r="4.5" fill="#c084fc" class="mp4" filter="url(#mBloom)"/>
+    <line x1="18" y1="64" x2="254" y2="64" stroke="#c084fc" stroke-opacity="0.22"/>
+    <text x="18" y="84" fill="#9a8cc2" font-size="9.5" class="ml">CORE</text>
+    <text x="18" y="101" fill="#f3eaff" font-size="12.2" class="mv">Tor · WebTunnel · Snowflake · obfs4</text>
+    <text x="18" y="126" fill="#9a8cc2" font-size="9.5" class="ml">CONFIGS</text>
+    <text x="18" y="143" fill="#e9d5ff" font-size="12" class="mv">Autopilot + Auto OOB Bridges</text>
+    <text x="18" y="168" fill="#9a8cc2" font-size="9.5" class="ml">BEST FOR</text>
+    <rect x="16" y="177" width="240" height="30" rx="10" fill="#211240" stroke="#c084fc" stroke-opacity="0.44"/>
+    <text x="136" y="196" text-anchor="middle" fill="#e9d5ff" font-size="11.2" class="mv">Heavy Censorship &amp; Fallback</text>
+  </g>
+
+  <!-- Bottom Shared Guarantee Strip -->
+  <rect x="22" y="280" width="1156" height="24" rx="12" fill="#081326" stroke="#52f3e8" stroke-opacity="0.22"/>
+  <text x="600" y="296" text-anchor="middle" fill="#9dc2df" font-size="10.4" class="ml">
+    <tspan fill="#52f3e8">●</tspan>  AUTO WINDOWS PROXY   ·   SAFE CRASH RESTORE   ·   SING-BOX TUN MODE   ·   APP BYPASS   ·   MOBILE LAN GATEWAY  <tspan fill="#c084fc">●</tspan>
+  </text>
+</svg>

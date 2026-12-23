@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-label="Oryx-SNI-Spoofer 3D SNI Lab and Clean IP">
+  <defs>
+    <linearGradient id="lbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b18"/>
+      <stop offset="100%" stop-color="#110b26"/>
+    </linearGradient>
+    <linearGradient id="lbRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#52f3e8" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="laserSweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#52f3e8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lbClip"><rect x="32" y="88" width="536" height="218" rx="14"/></clipPath>
+    <filter id="lbSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <style>
+    .t {{ font-family: 'Segoe UI', Inter, sans-serif; }}
+    .m {{ font-family: 'JetBrains Mono', Consolas, monospace; }}
+    .laser {{ animation: scanY 3.6s ease-in-out infinite; }}
+    .dp {{ animation: dpL 2s ease-in-out infinite; }}
+    @keyframes scanY {{ 0%, 100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(190px); }} }}
+    @keyframes dpL {{ 0%, 100% {{ opacity: 0.4; }} 50% {{ opacity: 1; }} }}
+  </style>
+
+  <g filter="url(#lbSh)">
+    <rect x="10" y="14" width="580" height="366" rx="18" fill="#02060e" stroke="#c084fc" stroke-opacity="0.24"/>
+    <rect x="10" y="8" width="580" height="366" rx="18" fill="url(#lbBg)" stroke="url(#lbRim)" stroke-width="1.4"/>
+  </g>
+  <rect x="120" y="8.5" width="360" height="2" fill="url(#lbRim)"/>
+
+  <text x="32" y="40" fill="#d8b4fe" font-size="10" font-weight="800" letter-spacing="1.8" class="m">SIGNAL LABORATORY · CLEAN IP</text>
+  <text x="32" y="64" fill="#ffffff" font-size="20" font-weight="900" class="t">SNI Lab &amp; Edge Scanner</text>
+  <rect x="444" y="30" width="124" height="28" rx="14" fill="#1d123b" stroke="#c084fc" stroke-opacity="0.6"/>
+  <circle cx="460" cy="44" r="4" fill="#c084fc" class="dp"/>
+  <text x="472" y="48" fill="#f3e8ff" font-size="10.2" font-weight="800" class="m">TLS PROBING</text>
+
+  <!-- Scanning Table Surface -->
+  <rect x="32" y="88" width="536" height="218" rx="14" fill="#071324" stroke="#224163"/>
+  <g clip-path="url(#lbClip)">
+    <!-- Rows -->
+    <g transform="translate(46, 102)">
+      <rect width="508" height="40" rx="9" fill="#0d2638" stroke="#52f3e8" stroke-opacity="0.6"/>
+      <text x="14" y="25" fill="#52f3e8" font-size="11.5" font-weight="800" class="m">★  chatgpt.com</text>
+      <text x="200" y="25" fill="#b8d9ec" font-size="11" class="m">104.18.32.47</text>
+      <rect x="345" y="14" width="88" height="10" rx="5" fill="#051220"/><rect x="345" y="14" width="82" height="10" rx="5" fill="#1ee888"/>
+      <text x="494" y="25" text-anchor="end" fill="#86ffc6" font-size="11.5" font-weight="800" class="m">34ms</text>
+    </g>
+    <g transform="translate(46, 152)">
+      <rect width="508" height="40" rx="9" fill="#0a1a2e" stroke="#203b59"/>
+      <text x="14" y="25" fill="#e6f5ff" font-size="11.5" font-weight="700" class="m">   speed.cloudflare.com</text>
+      <text x="200" y="25" fill="#92b2cc" font-size="11" class="m">172.64.155.12</text>
+      <rect x="345" y="14" width="88" height="10" rx="5" fill="#051220"/><rect x="345" y="14" width="72" height="10" rx="5" fill="#52f3e8"/>
+      <text x="494" y="25" text-anchor="end" fill="#7ffbf2" font-size="11.5" font-weight="800" class="m">41ms</text>
+    </g>
+    <g transform="translate(46, 202)">
+      <rect width="508" height="40" rx="9" fill="#0a1a2e" stroke="#203b59"/>
+      <text x="14" y="25" fill="#e6f5ff" font-size="11.5" font-weight="700" class="m">   support.cloudflare.com</text>
+      <text x="200" y="25" fill="#92b2cc" font-size="11" class="m">188.114.96.22</text>
+      <rect x="345" y="14" width="88" height="10" rx="5" fill="#051220"/><rect x="345" y="14" width="60" height="10" rx="5" fill="#38bdf8"/>
+      <text x="494" y="25" text-anchor="end" fill="#93ddff" font-size="11.5" font-weight="800" class="m">53ms</text>
+    </g>
+    <g transform="translate(46, 252)">
+      <rect width="508" height="40" rx="9" fill="#0a1a2e" stroke="#203b59"/>
+      <text x="14" y="25" fill="#e6f5ff" font-size="11.5" font-weight="700" class="m">   zula.ir / ECH Edge</text>
+      <text x="200" y="25" fill="#92b2cc" font-size="11" class="m">162.159.135.42</text>
+      <rect x="345" y="14" width="88" height="10" rx="5" fill="#051220"/><rect x="345" y="14" width="54" height="10" rx="5" fill="#c084fc"/>
+      <text x="494" y="25" text-anchor="end" fill="#e9d5ff" font-size="11.5" font-weight="800" class="m">61ms</text>
+    </g>
+    <!-- Animated Laser Scanner Beam -->
+    <rect x="32" y="88" width="536" height="24" fill="url(#laserSweep)" class="laser"/>
+  </g>
+
+  <!-- Bottom Action Strip -->
+  <rect x="32" y="320" width="260" height="34" rx="10" fill="#092434" stroke="#52f3e8" stroke-opacity="0.45"/>
+  <text x="162" y="341" text-anchor="middle" fill="#7ffbf2" font-size="11" font-weight="800" class="t">Apply Best SNI to All Profiles</text>
+  <rect x="308" y="320" width="260" height="34" rx="10" fill="#181235" stroke="#c084fc" stroke-opacity="0.5"/>
+  <text x="438" y="341" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="800" class="t">Fetch ECH Keys (Multi-DoH)</text>
+</svg>

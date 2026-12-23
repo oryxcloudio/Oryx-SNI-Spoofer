@@ -49,11 +49,9 @@
 
 ‏**Oryx-SNI-Spoofer** برای ویندوز، چندین موتور کامل تونل و دورزدن فیلترینگ را در یک داشبورد دوزبانه (فارسی و انگلیسی، با چیدمان راست‌به‌چپ و چپ‌به‌راست) کنار هم قرار می‌دهد:
 
-| | موتور ۱ — <code>Xray</code> | موتور ۲ — <code>Oryx PoW</code> | موتور ۳ — <code>Oryx Direct</code> | موتور ۴ — <code>Oryx Tor</code> |
-|---|---|---|---|---|
-| هسته | <code>Xray</code> + هسته SNI Spoofing گروه Patterniha | <code>aether</code> (‏WARP / MASQUE) + <code>Psiphon</code> | وایرگارد روی HTTP/2 یا TLS مستقیم + DNS Lab | شبکه <code>Tor</code> با WebTunnel، Snowflake و obfs4 |
-| نیاز به کانفیگ | دارد (لیست پیشنهادی، کانفیگ خودتان یا سازنده کانفیگ) | ندارد | ندارد | ندارد (دریافت خودکار پل OOB) |
-| مناسب برای | خطوط همراه اول و ایرانسل با فیلترینگ SNI | خطوطی که کانفیگ‌ها مدام از کار می‌افتند | اتصال مستقیم و سریع روی شبکه‌های محدود | شرایط محدودیت شدید و دسترسی اضطراری |
+<div align="center">
+  <img src="assets/github/engines-matrix.svg" width="100%" alt="مقایسه سه‌بعدی ۴ موتور Oryx-SNI-Spoofer">
+</div>
 
 همه موتورها پروکسی ویندوز را خودکار تنظیم می‌کنند و هنگام قطع اتصال، خروج یا بعد از کرش، وضعیت قبلی پروکسی و شبکه را به‌صورت امن بازمی‌گردانند.
 
@@ -95,17 +93,21 @@
 
 ‏<code>Xray</code> ترافیک را از هسته Patterniha عبور می‌دهد؛ این هسته دست‌دهی TLS را با یک Fake SNI به سمت یک لبه تمیز Cloudflare پنهان می‌کند.
 
+<div align="center">
+  <img src="assets/github/engine1-home.svg" width="100%" alt="صفحه خانه سه‌بعدی موتور ۱ — Xray SNI">
+  <br><sub><b>صفحه خانه موتور ۱ — Xray و SNI Spoofing</b></sub>
+</div>
+
+<br/>
+
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/readme/engine1-home.png" width="860" alt="صفحه خانه موتور ۱"><br><sub>صفحه خانه موتور ۱</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-sni-maker.svg" width="100%" alt="سازنده کانفیگ سه‌بعدی"><br><sub><b>سازنده کانفیگ (SNI Maker)</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-sni-lab.svg" width="100%" alt="آزمایشگاه SNI سه‌بعدی"><br><sub><b>آزمایشگاه SNI و یابنده آی‌پی تمیز</b></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-maker.png" alt="سازنده کانفیگ"><br><sub>سازنده کانفیگ</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-lab.png" alt="آزمایشگاه SNI"><br><sub>آزمایشگاه SNI</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-tuning.png" alt="تنظیمات"><br><sub>تنظیمات</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/wizard.png" alt="دستیار شروع سریع"><br><sub>دستیار شروع سریع</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-tuning.svg" width="100%" alt="تنظیمات پیشرفته سه‌بعدی"><br><sub><b>تنظیمات ساده و حرفه‌ای (Pattern Core)</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-wizard.svg" width="100%" alt="دستیار شروع سریع سه‌بعدی"><br><sub><b>دستیار هوشمند شروع سریع</b></sub></td>
 </tr>
 </table>
 
@@ -113,19 +115,29 @@
 
 بدون نیاز به کانفیگ: <code>aether</code> یک مسیر WARP (با MASQUE یا WireGuard و جستجوی آی‌پی تمیز) می‌سازد و <code>Psiphon</code> از داخل آن عبور می‌کند. کشور خروجی را انتخاب کنید یا روی «خودکار» بگذارید.
 
+<div align="center">
+  <img src="assets/github/engine2-home.svg" width="100%" alt="صفحه خانه سه‌بعدی موتور ۲ — Oryx PoW">
+  <br><sub><b>صفحه خانه موتور ۲ — Oryx PoW (سایفون روی وارپ)</b></sub>
+</div>
+
+<br/>
+
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/readme/engine2-home.png" alt="صفحه خانه موتور ۲"><br><sub>صفحه خانه موتور ۲</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-settings.png" alt="تنظیمات موتور ۲"><br><sub>تنظیمات موتور ۲</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-country.png" alt="انتخاب کشور خروجی"><br><sub>انتخاب کشور خروجی</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine2-settings.svg" width="100%" alt="تنظیمات سه‌بعدی موتور ۲"><br><sub><b>تنظیمات موتور PoW</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine2-country.svg" width="100%" alt="انتخاب کشور خروجی سه‌بعدی"><br><sub><b>انتخاب کشور خروجی (۴۸ منطقه)</b></sub></td>
 </tr>
 </table>
 
 گزینه‌ها: سایفون روی وارپ (پیش‌فرض)، فرگمنت HTTP/2، چند اتصال هم‌زمان MASQUE، انتخاب کم‌تأخیرترین آی‌پی و اولویت سایفون مستقیم.
 
 ## موتورهای مکمل — Oryx Direct و Oryx Tor
+
+<div align="center">
+  <img src="assets/github/engines-direct-tor.svg" width="100%" alt="موتورهای سه‌بعدی Oryx Direct و Oryx Tor">
+</div>
+
+<br/>
 
 - **Oryx Direct:** عبور مستقیم ترافیک وایرگارد از بستر HTTP/2 یا TLS همراه با **آزمایشگاه DNS (DNS Lab)** و مسیریابی مستقیم سایت‌ها.
 - **Oryx Tor:** اتصال خودکار (Autopilot) به شبکه Tor با پشتیبانی از پل‌های **WebTunnel**، **Snowflake**، **obfs4** و دریافت خودکار پل‌ها بدون نیاز به تنظیم دستی.

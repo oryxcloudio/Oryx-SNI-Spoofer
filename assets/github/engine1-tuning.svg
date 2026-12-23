@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" width="600" height="390" role="img" aria-label="Oryx-SNI-Spoofer 3D Advanced Tuning">
+  <defs>
+    <linearGradient id="tnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b18"/>
+      <stop offset="100%" stop-color="#110b26"/>
+    </linearGradient>
+    <linearGradient id="tnRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52f3e8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="tnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52f3e8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="tnSh" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <style>
+    .t {{ font-family: 'Segoe UI', Inter, sans-serif; }}
+    .m {{ font-family: 'JetBrains Mono', Consolas, monospace; }}
+    .sl1 {{ animation: slideA 4.2s ease-in-out infinite; }}
+    .sl2 {{ animation: slideB 5s ease-in-out infinite; }}
+    @keyframes slideA {{ 0%, 100% {{ transform: translateX(0px); }} 50% {{ transform: translateX(48px); }} }}
+    @keyframes slideB {{ 0%, 100% {{ transform: translateX(0px); }} 50% {{ transform: translateX(-36px); }} }}
+  </style>
+
+  <g filter="url(#tnSh)">
+    <rect x="10" y="14" width="580" height="366" rx="18" fill="#02060e" stroke="#52f3e8" stroke-opacity="0.22"/>
+    <rect x="10" y="8" width="580" height="366" rx="18" fill="url(#tnBg)" stroke="url(#tnRim)" stroke-width="1.4"/>
+  </g>
+  <rect x="120" y="8.5" width="360" height="2" fill="url(#tnRim)"/>
+
+  <text x="32" y="40" fill="#52f3e8" font-size="10" font-weight="800" letter-spacing="1.8" class="m">PATTERN CORE &amp; GENE LAB</text>
+  <text x="32" y="64" fill="#ffffff" font-size="20" font-weight="900" class="t">Simple &amp; Pro Tuning</text>
+
+  <!-- Segmented Tabs -->
+  <rect x="32" y="80" width="536" height="34" rx="10" fill="#071324" stroke="#1e3c5c"/>
+  <rect x="36" y="84" width="128" height="26" rx="7" fill="url(#tnGrad)"/>
+  <text x="100" y="101" text-anchor="middle" fill="#04121f" font-size="11" font-weight="900" class="t">Pattern Core</text>
+  <text x="234" y="101" text-anchor="middle" fill="#89a8c4" font-size="11" font-weight="600" class="t">SNI &amp; ECH</text>
+  <text x="366" y="101" text-anchor="middle" fill="#89a8c4" font-size="11" font-weight="600" class="t">DNS &amp; Routing</text>
+  <text x="498" y="101" text-anchor="middle" fill="#89a8c4" font-size="11" font-weight="600" class="t">Gene Pool</text>
+
+  <!-- 3D Tuning Toggle Cards -->
+  <g transform="translate(32, 128)">
+    <rect width="260" height="58" rx="12" fill="#0a1a2e" stroke="#52f3e8" stroke-opacity="0.38"/>
+    <text x="16" y="25" fill="#ffffff" font-size="12.5" font-weight="800" class="t">Iranian Sites Direct</text>
+    <text x="16" y="44" fill="#7fa8c4" font-size="10" class="m">Bypass .ir &amp; Iran IPs</text>
+    <rect x="206" y="18" width="40" height="22" rx="11" fill="#52f3e8"/><circle cx="235" cy="29" r="8" fill="#041524"/>
+  </g>
+  <g transform="translate(308, 128)">
+    <rect width="260" height="58" rx="12" fill="#0a1a2e" stroke="#a855f7" stroke-opacity="0.45"/>
+    <text x="16" y="25" fill="#ffffff" font-size="12.5" font-weight="800" class="t">ECH Multi-Resolver</text>
+    <text x="16" y="44" fill="#a297c9" font-size="10" class="m">Parallel DoH Key Cache</text>
+    <rect x="206" y="18" width="40" height="22" rx="11" fill="#a855f7"/><circle cx="235" cy="29" r="8" fill="#ffffff"/>
+  </g>
+  <g transform="translate(32, 198)">
+    <rect width="260" height="58" rx="12" fill="#0a1a2e" stroke="#234263"/>
+    <text x="16" y="25" fill="#e6f5ff" font-size="12.5" font-weight="800" class="t">Xray Mux (Off Default)</text>
+    <text x="16" y="44" fill="#7b9eb8" font-size="10" class="m">Keeps SNI/ECH WS Stable</text>
+    <rect x="206" y="18" width="40" height="22" rx="11" fill="#172c44" stroke="#35587a"/><circle cx="217" cy="29" r="8" fill="#89a8c4"/>
+  </g>
+  <g transform="translate(308, 198)">
+    <rect width="260" height="58" rx="12" fill="#0a1a2e" stroke="#52f3e8" stroke-opacity="0.38"/>
+    <text x="16" y="25" fill="#ffffff" font-size="12.5" font-weight="800" class="t">Gene Lab Import</text>
+    <text x="16" y="44" fill="#7fa8c4" font-size="10" class="m">strategies.json Adaptive</text>
+    <rect x="206" y="18" width="40" height="22" rx="11" fill="#1ee888"/><circle cx="235" cy="29" r="8" fill="#041524"/>
+  </g>
+
+  <!-- Animated Precision Sliders -->
+  <rect x="32" y="270" width="536" height="84" rx="13" fill="#071324" stroke="#224163"/>
+  <text x="50" y="294" fill="#9bc0dc" font-size="10.2" font-weight="700" class="m">OOB FRAGMENT / DESYNC OFFSET</text>
+  <rect x="50" y="304" width="500" height="6" rx="3" fill="#0f233b"/>
+  <rect x="50" y="304" width="280" height="6" rx="3" fill="url(#tnGrad)"/>
+  <circle cx="290" cy="307" r="8" fill="#ffffff" stroke="#52f3e8" stroke-width="2.5" class="sl1"/>
+
+  <text x="50" y="332" fill="#b4a0d6" font-size="10.2" font-weight="700" class="m">QUALITY PROBE CONCURRENCY</text>
+  <rect x="50" y="340" width="500" height="6" rx="3" fill="#0f233b"/>
+  <rect x="50" y="340" width="360" height="6" rx="3" fill="url(#tnGrad)"/>
+  <circle cx="385" cy="343" r="8" fill="#ffffff" stroke="#c084fc" stroke-width="2.5" class="sl2"/>
+</svg>

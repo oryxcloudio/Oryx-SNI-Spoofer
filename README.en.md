@@ -47,11 +47,9 @@
 
 **Oryx-SNI-Spoofer** for Windows wraps complete tunnel engines in one bilingual (Persian/English, RTL/LTR) desktop app:
 
-| | Engine 1 — `Xray` | Engine 2 — `Oryx PoW` | Engine 3 — `Oryx Direct` | Engine 4 — `Oryx Tor` |
-|---|---|---|---|---|
-| Core | `Xray` + Patterniha SNI-spoofing core | `aether` (WARP / MASQUE) + `Psiphon` | WireGuard over HTTP/2 or direct TLS + DNS Lab | `Tor` with WebTunnel, Snowflake & obfs4 |
-| Needs configs | Yes (built-in suggested list, your own, or SNI Maker) | No | No | No (OOB automatic bridge fetch) |
-| Best for | MCI / IranCell lines with SNI filtering | Lines where configs keep dying | Fast direct routes on filtered networks | Heavy censorship & resilient fallback |
+<div align="center">
+  <img src="assets/github/engines-matrix.svg" width="100%" alt="Oryx-SNI-Spoofer 4-Engine 3D Comparison Matrix">
+</div>
 
 All engines apply the Windows proxy automatically and restore the previous proxy and network state on disconnect, exit, or after a crash.
 
@@ -93,17 +91,21 @@ All engines apply the Windows proxy automatically and restore the previous proxy
 
 Xray routes traffic through the Patterniha core, which disguises the TLS handshake with a fake SNI toward a clean Cloudflare edge.
 
+<div align="center">
+  <img src="assets/github/engine1-home.svg" width="100%" alt="Engine 1 Xray + SNI Spoofing 3D Home">
+  <br><sub><b>Engine 1 — Xray + SNI Spoofing Control</b></sub>
+</div>
+
+<br/>
+
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/readme/engine1-home.png" width="860" alt="Engine 1 home screen"><br><sub>Engine 1 home screen</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-sni-maker.svg" width="100%" alt="3D SNI Config Maker"><br><sub><b>SNI Config Maker</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-sni-lab.svg" width="100%" alt="3D SNI Lab & Clean IP"><br><sub><b>SNI Lab &amp; Clean IP Scanner</b></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-maker.png" alt="SNI Maker"><br><sub>SNI Maker</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-sni-lab.png" alt="SNI Lab"><br><sub>SNI Lab</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine1-tuning.png" alt="Tuning"><br><sub>Tuning</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/wizard.png" alt="Quick-start wizard"><br><sub>Quick-start wizard</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-tuning.svg" width="100%" alt="3D Tuning"><br><sub><b>Simple &amp; Pro Tuning</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine1-wizard.svg" width="100%" alt="3D Quick-Start Wizard"><br><sub><b>Quick-Start Smart Wizard</b></sub></td>
 </tr>
 </table>
 
@@ -111,19 +113,29 @@ Xray routes traffic through the Patterniha core, which disguises the TLS handsha
 
 No configs needed: `aether` raises a WARP leg (MASQUE / WireGuard ladder with clean-IP scanning) and `Psiphon` runs through it. Pick an exit country or leave it on Auto.
 
+<div align="center">
+  <img src="assets/github/engine2-home.svg" width="100%" alt="Engine 2 Oryx PoW 3D Home">
+  <br><sub><b>Engine 2 — Oryx PoW (Psiphon over WARP)</b></sub>
+</div>
+
+<br/>
+
 <table>
 <tr>
-<td colspan="2" align="center"><img src="assets/readme/engine2-home.png" alt="Engine 2 home"><br><sub>Engine 2 home</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-settings.png" alt="PoW settings"><br><sub>PoW settings</sub></td>
-<td width="50%" valign="top" align="center"><img src="assets/readme/engine2-country.png" alt="Exit country"><br><sub>Exit country</sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine2-settings.svg" width="100%" alt="3D PoW Settings"><br><sub><b>PoW Engine Settings</b></sub></td>
+<td width="50%" valign="top" align="center"><img src="assets/github/engine2-country.svg" width="100%" alt="3D Exit Country Picker"><br><sub><b>Exit Country Selector (48 Regions)</b></sub></td>
 </tr>
 </table>
 
 Options include Psiphon-over-WARP (default), HTTP/2 fragment, parallel MASQUE sessions, low-RTT IP pick and direct-Psiphon-first.
 
 ## Additional Engines — Oryx Direct & Oryx Tor
+
+<div align="center">
+  <img src="assets/github/engines-direct-tor.svg" width="100%" alt="Oryx Direct and Oryx Tor 3D Showcase">
+</div>
+
+<br/>
 
 - **Oryx Direct:** WireGuard over HTTP/2 or direct TLS with built-in **DNS Lab** and direct site routing.
 - **Oryx Tor:** Autopilot Tor connectivity supporting **WebTunnel**, **Snowflake**, **obfs4**, and automatic OOB bridge fetching.
@@ -175,7 +187,8 @@ powershell -ExecutionPolicy Bypass -File .uild.ps1
 
 Run from source without packaging: `python -m pip install -r requirements.txt`, `.\install-engine.ps1`, `python main.py`.
 
-To package a release, install WiX Toolset 6.0.2 with `dotnet tool install --global wix --version 6.0.2` and run `.elease.ps1`. All Windows x64 packages (`Oryx-SNI-Spoofer-Update-3.3.3.exe`, MSI, Portable) and their SHA-256 hashes are written to `github_release`. Both distributions keep settings in `%APPDATA%\Oryx-SNI-Spoofer`.
+To package a release, install WiX Toolset 6.0.2 with `dotnet tool install --global wix --version 6.0.2` and run `.
+elease.ps1`. All Windows x64 packages (`Oryx-SNI-Spoofer-Update-3.3.3.exe`, MSI, Portable) and their SHA-256 hashes are written to `github_release`. Both distributions keep settings in `%APPDATA%\Oryx-SNI-Spoofer`.
 
 ## FAQ & troubleshooting
 
