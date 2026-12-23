@@ -18,7 +18,7 @@ from uac_desktop.update_checker import (
 
 
 REPO_URL = "https://github.com/example/UAC-Spoofer-Desktop"
-RELEASE_URL = REPO_URL + "/releases/tag/v1.5.1"
+RELEASE_URL = REPO_URL + "/releases/tag/v9.5.1"
 
 
 class FakeResponse:
@@ -51,10 +51,10 @@ class FakeSession:
         self.closed = True
 
 
-def release_payload(tag="v1.5.1", **overrides):
+def release_payload(tag="v9.5.1", **overrides):
     payload = {
         "tag_name": tag,
-        "name": "UAC Spoofer 1.5.1",
+        "name": "UAC Spoofer 9.5.1",
         "html_url": RELEASE_URL,
         "published_at": "2026-07-13T12:00:00Z",
         "body": "Performance release",
@@ -62,11 +62,11 @@ def release_payload(tag="v1.5.1", **overrides):
         "assets": [
             {
                 "name": "source.zip",
-                "browser_download_url": "https://github.com/example/UAC-Spoofer-Desktop/releases/download/v1.5.1/source.zip",
+                "browser_download_url": "https://github.com/example/UAC-Spoofer-Desktop/releases/download/v9.5.1/source.zip",
             },
             {
                 "name": "UAC-Spoofer-Desktop-Windows-x64.zip",
-                "browser_download_url": "https://github.com/example/UAC-Spoofer-Desktop/releases/download/v1.5.1/windows.zip",
+                "browser_download_url": "https://github.com/example/UAC-Spoofer-Desktop/releases/download/v9.5.1/windows.zip",
             },
         ],
     }
@@ -130,7 +130,7 @@ def test_latest_release_uses_expected_api_headers_timeout_and_package_version():
     info = check_latest_release(REPO_URL, session=session)
 
     assert info.current_version == __version__
-    assert info.latest_version == "1.5.1"
+    assert info.latest_version == "9.5.1"
     assert info.is_update_available is True
     assert info.release_url == RELEASE_URL
     assert info.asset_name == "UAC-Spoofer-Desktop-Windows-x64.zip"
